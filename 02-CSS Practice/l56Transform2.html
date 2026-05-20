@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box and Text shadow</title>
+    <Style>
+        .container
+        {
+            border: 2px solid blue;
+            background-color: bisque;
+            width: 80vw;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .box{
+            border:2px solid black;
+            margin: 2px;
+            height: 200px;
+            width: 200px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            transition: all 2s ;
+            cursor: pointer;
+            
+        }
+        .box:hover{
+            /* ghoomana */
+            /* transform: rotate(45deg); */
+            /* transform: rotate(180deg); */
+            /* transform: rotate(260deg); */
+            /* transform: rotate(360deg); */
+            /* transform: rotate(-90deg); */
+            background-color: magenta;
+            border-radius: 5px;
+            /* expand in x and y axis */
+            /* transform:scale(2) ; */
+            /* transform:scale(1) ; */
+            /* transform:scale(-1) ; */
+            /* transform:scale(4) ; */
+            /* transform:scaleX(2) ; */
+            /* transform:scaleY(2) ; */
+            /* skew means stretch */
+            /* transform:skew(45deg); */
+            /* transform:skew(-45deg); */
+            /* transform:skew(95deg); */
+            /* move left and right */
+            transform: translate(100px);
+            transform: translateY(200px);
+            /* transform: translateY(-200px); */
+
+        }
+        
+
+    </Style>
+</head>
+<body>
+    
+    <div class="container">
+        
+        <div class="box">
+            Saad Huzaif
+        </div>
+
+        
+    </div>
+    
+</body>
+</html>

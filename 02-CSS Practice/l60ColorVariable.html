@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Variables</title>
+    
+     
+    <style>
+      :root{
+        --primary-color:darkmagenta;
+        --secondary-color:green;
+        --font-size:25px;
+
+      }
+
+        .p1{
+            background-color: var(--primary-color);
+        }
+
+        .p2,.p3{
+            background-color: var(--secondary-color);
+        }
+        .p4,.p5{
+            font-size: var(--font-size);
+        }
+     
+    </style>
+</head>
+<body>
+    <p class="p1">Lorem ipsum dolor sit amet.</p>
+    <p class="p2">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Error, a!</p>
+    <p class="p3">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+    <p class="p4">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    <p class="p5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci at ad impedit vero possimus facere.</p>
+</body>
+</html>

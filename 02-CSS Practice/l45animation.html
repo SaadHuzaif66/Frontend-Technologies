@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        h2{
+            text-align: center;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            background-color: darkcyan;
+            text-align: center;
+            border-radius: 50%;
+            margin: 100px;
+            animation-name: MyfirstAnimation;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+            animation-delay: 2s;
+            /* animation-iteration-count: infinite; */
+            animation-iteration-count: 2;
+            animation-direction:normal ;
+
+
+
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+
+            animation: MysecondAnimation 2s ease-in 2s 1 normal;
+
+        }
+        @keyframes MyfirstAnimation {
+            from{transform: rotate(0deg);}
+            to{transform: rotate(90deg);}
+            
+        }
+
+        /* @keyframes MysecondAnimation {
+             0%{transform: translatex(0px);}
+            50%{transform: translatey(100px);}
+            100%{transform: translatex(100px);}
+            
+        } */
+
+    </style>
+</head>
+<body>
+   <h2>Animation is a template</h2>
+   
+   <div class="box">Animation</div>
+</body>
+</html>

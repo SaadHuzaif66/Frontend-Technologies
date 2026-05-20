@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .card-container {
+            height: 100vh;
+            width: 100vw;
+            background-color: paleturquoise;
+            border: 5px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .card {
+            height: 480px;
+            width: 300px;
+            /* border: 2px solid black; */
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 7px 5px 6px 6px rgba(0, 0, 0, 0.7);
+        }
+        .card-img{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid black;
+            margin: 20px;
+            background-color:rgb(86, 86, 201);
+            border-radius:10px;
+            height:55%;
+        }
+        img{
+           height: 150px;
+           margin: 50px;
+        }
+        .card-content{
+            margin: 20px;
+        }
+        p{
+            font-weight: 400;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="card-img">
+                <img src="/Assets/images/qr.webp" alt="qr" >
+
+            </div>
+            <div class="card-content">
+                <h2>Improve your front skills by building projects</h2>
+                <p>Scan the QR Code to visit Front Mentor and take your coding skills to next level</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

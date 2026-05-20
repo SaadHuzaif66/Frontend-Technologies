@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions Property</title>
+    <!-- static -->
+    <!-- relative -->
+    <!-- absolute -->
+    <!-- fixed -->
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        h2{
+            text-align: center;
+        }
+        .container
+        {
+            height: 80vh;
+            width: 80vw;
+            border: 2px solid blue;
+            margin: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .box{
+            height: 100px;
+            width:100px;
+            border: 2px solid black;
+            margin: 8px;
+            
+
+        }
+        .box1{
+            background-color: darkcyan;
+            position: static;
+            /* will be fix in his position not move any where */
+        }
+        .box2{
+            background-color: darkgoldenrod;
+            position:relative ;
+            top: 20px;
+            left: 20px;
+            /* bottom: 20px; */
+            /* right: 20px; */
+
+            /* It will move respect to its position or relative to its positon */
+
+        }
+        .box3{
+            background-color: darkmagenta;
+            /* the box will move relative to its parent in this case parent is container and it will move acordingly to its parent and space acquire by the other box */
+            /* if there is no then its move accordingly body */
+            position: absolute;
+            top:0px ;
+            /* top:20px ; */
+            /* top:40px ; */
+            /* left: 0px; */
+            /* left: 20px; */
+            /* left: 40px; */
+            /* right: 0px; */
+            /* right: 90px; */
+             
+            /* by doing the position absolute  the box move relative to its parent ancestors and its sapce its aquire by the other box */
+        }
+        .box4{
+            background-color: darkkhaki;
+            position:fixed;
+            /* right: 10px; */
+            left: 10px;
+            /* bottom: 10px; */
+            
+            /* it is relative to its parent container means body that is vh and vw  */
+        }
+        .box5{
+            background-color: darkgrey;
+            position: sticky;
+            top: 400px;
+            /* Stick will stick within it parent conatiner */
+        }
+     </style>
+</head>
+<body>
+    <h2>Positions Play Ground</h2>
+    <div class="container">
+    <div class="box1 box">1.Staic</div>
+    <div class="box2 box">2.Relative</div>
+    <div class="box3 box">3.Absolute</div>
+    <div class="box4 box">4.Fixed</div>
+    <div class="box5 box">5.Sticky</div>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui voluptate eius ipsum minima corporis neque adipisci nisi natus magnam omnis minus incidunt veniam earum beatae eaque nihil expedita debitis illum, atque eligendi cupiditate voluptas! Iste soluta illo iusto debitis tenetur vitae sequi iure suscipit dolorem harum! Eaque, repudiandae earum pariatur itaque doloremque autem iure eos vero, debitis reiciendis, magnam sit. Magnam et fugiat dicta optio dignissimos? Optio ab aperiam ex maiores voluptatum molestias molestiae aliquid beatae, sapiente omnis, voluptatibus accusamus nulla autem, quod nostrum iusto explicabo officia qui delectus libero nam vero. Unde sunt illo maxime enim sit iste assumenda velit obcaecati ab, fugiat mollitia voluptates atque porro quibusdam officiis commodi, impedit maiores dolorum fugit molestiae! Voluptates, odio assumenda quis earum autem harum minima aliquid velit itaque neque facere. Eius porro omnis praesentium repudiandae obcaecati. Facere quia beatae amet omnis veritatis expedita rem necessitatibus eum laboriosam rerum excepturi dolorem porro architecto sit doloremque, dolores quis, est recusandae, eos modi adipisci ex in ab tenetur. Rerum iure officia pariatur voluptatem cumque facilis perferendis fugiat saepe ea similique ut veniam earum doloremque beatae, soluta, consequatur voluptates omnis maxime magnam doloribus voluptatum nihil quia? Dicta aperiam iure eligendi sunt, blanditiis atque? Cupiditate dolore at enim voluptas labore libero blanditiis consectetur eaque odit dolorum unde, totam eius sint mollitia cum. Praesentium, a! Unde sed soluta inventore dignissimos eaque? Maiores repudiandae nobis sequi esse possimus quisquam obcaecati animi minus fugiat repellendus unde qui velit dolor tenetur, illo voluptas eos rem assumenda. Et, saepe ullam quam nemo consequuntur eaque? Maxime consequatur, non nisi quas mollitia obcaecati repudiandae accusantium, id cumque iste accusamus ipsam reprehenderit omnis impedit sequi veniam necessitatibus esse consectetur cupiditate architecto minima? Maiores cumque unde nulla iure? Suscipit nulla maxime ipsum! Asperiores error amet ea quas doloremque repudiandae blanditiis saepe nam vel, eius animi?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Optio voluptates consequuntur accusantium error reprehenderit, cumque ipsa ea id, nulla molestias aliquam, culpa ullam assumenda illum esse fugiat corporis sint. Expedita quibusdam dolorem exercitationem. Alias nobis ab, iste perspiciatis fugiat exercitationem in optio sequi repudiandae omnis at illo. Repellat, commodi porro et officiis adipisci nostrum explicabo necessitatibus, laudantium ipsum, soluta nam praesentium! Consequuntur distinctio laborum voluptas perspiciatis maxime at cupiditate suscipit, aut deleniti quis cum fuga. Sequi esse magnam necessitatibus vitae id cum, porro cumque quisquam! Nulla, possimus laboriosam. Ea voluptates adipisci neque doloremque rem quasi natus, exercitationem voluptatum corporis voluptatibus, culpa sapiente saepe dignissimos asperiores! Fugiat hic modi exercitationem laudantium quod sequi eveniet ipsum quis maiores fugit animi eum, totam obcaecati atque. Cupiditate minus corporis a unde alias? Eaque, accusantium expedita dolor nesciunt magni, asperiores inventore harum repellendus reprehenderit magnam saepe accusamus eum recusandae corrupti aperiam perferendis officiis. Labore deleniti est reiciendis possimus nesciunt, magni earum, distinctio eligendi quae tempore perspiciatis. Officiis similique accusantium corrupti saepe molestiae distinctio, necessitatibus aperiam praesentium ullam nisi minima, sunt fuga totam illo maxime numquam, provident aut? Numquam consectetur optio itaque odit iusto pariatur, officiis quam, deleniti aperiam alias excepturi, molestias laboriosam tempora nisi quasi.</p>
+</body>
+</html>

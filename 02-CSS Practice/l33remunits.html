@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Units:REM</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-size: 20px;
+        }
+.parent{
+    height:100px;
+    width: 100px;
+    background-color: darkcyan;
+    font-size: 10px;
+}
+.child{
+    /* Rem units relative to the root font size that is body , like if the root font size is 20px then child is 2rem that will be 40px*/
+    /* by default body font size will be 16px if not specify also */
+    background-color: darkgoldenrod;
+    font-size: 2rem;
+
+}
+    </style>
+<body>
+    Body text <br> <br>
+    <h2>REM Units </h2>
+    <br>
+    <div class="parent">Parent
+    <div class="child">child</div>
+    </div>
+</body>
+</html>

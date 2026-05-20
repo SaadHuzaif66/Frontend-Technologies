@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        /* transform has the following childeren
+         1)rotate (values in deg)
+         2)scale (only values)
+         3)translatex (values in px)
+         4)skew (values in deg)*/
+        h2{
+            text-align: center;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            background-color: darkcyan;
+            text-align: center;
+            margin: 100px;
+            transition: all 2s ease-in;
+
+            /* transform: rotate(45deg); */
+        }
+        .box:hover{
+            cursor: pointer;
+            transform: rotate(45deg);
+            /* transform: rotate(90deg); */
+            /* transform: rotate(180deg); */
+            /* transform: rotate(270deg); */
+            /* transform: rotatex(45deg); */
+            /* transform: rotatey(45deg); */
+            /* transform: rotatez(45deg); */
+            /* transform: rotate(-45deg); */
+
+            /* Scale means shrink or grow*/
+            /* transform: scale(4); */
+            /* transform: scalex(2); */
+            /* transform: scaley(4); */
+            /* transform: scaley(-4); */
+
+            /* translate move along axis*/
+            /* transform:translate(50px) ; */
+            /* transform:translatex(50px) ; */
+            /* transform:translatey(50px) ; */
+            /* transform:translatex(-50px) ; */
+            /* transform:translatey(-50px) ; */
+
+            /* skew means stretch(teda) */
+            /* transform: skew(45deg); */
+            /* transform: skew(-90deg); */
+            /* transform: skew(270deg); */
+        
+        }
+    </style>
+</head>
+<body>
+   <h2>Transform</h2>
+   
+   <div class="box">Transform</div>
+</body>
+</html>

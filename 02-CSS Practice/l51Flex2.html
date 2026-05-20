@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <!-- flex box is a 1d layout to arrange the items in row or column form -->
+     <!-- flex-Properties 
+      flex-Container Properties
+      1)display flex
+      2)flex direction
+      3)flex wrap:prevent from overflow and allow the content in next line
+      4)justify content
+      5)align items
+      6)align content:handles spaces between multiple lines of content
+
+      flex-items Properties
+      1)flex-grow:increase size
+      2)flex-shrink:decrease size
+      3)flex-order:change the position of the boxes
+      4)flex basis:set dimensions
+      -->
+
+      <style>
+        .container{
+            border: 2px solid black;
+            background-color: beige;
+          height: 550px;
+          width: 90vw;
+          margin: 2px;
+          padding: 2px;
+          display: flex;
+          /* by default flex direction will be row */
+          flex-direction: row;
+          /* flex-direction: row-reverse; */
+          /* flex-direction: column; */
+          /* flex-direction: column-reverse; */
+
+
+          flex-wrap: wrap;
+          /* flex-wrap: wrap-reverse; */
+          /* flex-wrap: nowrap; */
+
+
+          /* justify-content: start; */
+          /* justify-content: center; */
+          /* justify-content: end; */
+          /* justify-content: space-around; */
+          /* justify-content: space-between; */
+          /* justify-content: space-evenly; */
+           
+          /* if flex direction is row then justify cintent handle horizontal and align item hand vertical */
+          /* align-items: start; */
+          /* align-items: center; */
+          /* align-items: end; */
+
+          /*it works with wrap only when we have multiple line of contenct  */
+         /* align-content: start; */
+         /* align-content: center; */
+         /* align-content: end; */
+
+
+        }
+        .box{
+            height: 60px;
+            width: 60px;
+            border: 2px solid black;
+            margin: 2px;
+            padding: 2px;
+            
+        }
+
+        .box1{
+            background-color: darkcyan;
+            /* order will change the position of the boxes */
+            /* order: 5; */
+        }
+        .box2{
+            background-color:cyan;
+            /* flex-grow: 1; */
+            /* increse size */
+        }
+        .box3{
+            background-color: magenta;
+            /* flex-shrink: 2; */
+            /* decrese size */
+        }
+        .box4{
+            background-color:saddlebrown;
+            /* flex-basis: 400px; */
+            /* can set the dimensions */
+        }
+        .box5{
+            background-color: mediumseagreen;
+            /* align-self: center; */
+            /* align-self: start; */
+            /* align-self: end; */
+            
+        }
+        
+      </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">box1</div>
+        <div class="box box2">box2</div>
+        <div class="box box3">box3</div>
+        <div class="box box4">box4</div>
+        <div class="box box5">box5</div>
+
+        <!-- Additional boxes for for seeing the wrap behaviour and align content start,center and end -->
+        <!-- <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div>
+        <div class="box box5">box5</div> -->
+    </div>
+</body>
+</html>

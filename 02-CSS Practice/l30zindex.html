@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z index Property</title>
+    <style>
+.container{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 5px;
+    position: relative;
+}
+.box1{
+    background-color:darkcyan;
+    top: 30px;
+    left: 25px;
+    z-index: 14;
+}
+.box2{
+    background-color: darkkhaki;
+    /* z-index is used for the stacking order of the box */
+    /* The box which has more z index will overlap on the leaa z index box */
+    z-index:21;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <Style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            border: 2px solid blue;
+            background-color: bisque;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            box-sizing: border-box;
+
+        }
+
+        .box {
+            border: 2px solid black;
+            margin: 2px;
+            height: 80px;
+            width: 300px;
+            background-color: magenta;
+            position: relative;
+            border-radius: 12px;
+            /* animation-name:movesright; */
+            /* animation-duration: 3s; */
+            /* same speed */
+            /* animation-timing-function: linear; */
+            /* slow start and slow end */
+            /* animation-timing-function:ease; */
+            /* slow start fast end */
+            /* animation-timing-function:ease-in; */
+            /* fast start slow end */
+            /* animation-timing-function:ease-out; */
+            /* slow start and slow end */
+            /* animation-timing-function:ease-in-out; */
+            /* step wise animation */
+            /* animation-timing-function: steps(5); */
+            /* animation-delay: 1s; */
+            /* animation-iteration-count: 2; */
+            /* animation-iteration-count: infinite; */
+            /* animation-direction: alternate; */
+            /* animation-direction:reverse; */
+            /* animation-direction:alternate-reverse; */
+            /* animation-fill-mode: forwards; */
+            /* animation-fill-mode:backwards; */
+
+            /* short hand notation */
+
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+
+            animation: movesright 3s linear infinite alternate;
+        }
+
+        @keyframes movesright {
+            from {
+                top: 0px;
+                left: 0px;
+            }
+
+            to {
+                top: 0px;
+                left: 900px;
+            }
+        }
+
+        .box1 {
+            border: 2px solid black;
+            margin: 2px;
+            height: 80px;
+            width: 300px;
+            background-color: magenta;
+            position: relative;
+            border-radius: 12px;
+
+            animation: movesleft 3s linear infinite alternate;
+
+
+        }
+
+        @keyframes movesleft {
+            from {
+                top: 490px;
+                left: 600px;
+
+            }
+
+            to {
+                top: 490px;
+                left: -280px;
+
+            }
+        }
+
+        .circle {
+            border: 2px solid black;
+            margin: 2px;
+            height: 100px;
+            width: 100px;
+            background-color: magenta;
+            position: relative;
+            border-radius: 50%;
+            top: 200px;
+            animation: Circle 1s linear infinite alternate;
+
+        }
+
+        @keyframes Circle {
+            0% {
+                top:5% ;
+                left:10% ;
+            }
+
+            25% {
+                top: 50%;
+                left: 20%;
+            }
+            75% {
+                top: 50%;
+                left: 60%;
+            }
+            100% {
+                top: 4%;
+                left: 10%;
+            }
+        }
+    </Style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="box">
+
+        </div>
+
+        <div class="circle">
+
+        </div>
+
+
+        <div class="box1">
+
+        </div>
+
+
+
+    </div>
+
+</body>
+
+</html>

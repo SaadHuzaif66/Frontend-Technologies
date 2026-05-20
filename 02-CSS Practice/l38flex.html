@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Property</title>
+    <style>
+        /* flex container properties
+           1)display-flex
+           2)flex directions
+           3)justify content
+           4)align items
+           5)flex wrap 
+           6)align content*/
+
+           /* flex items properties
+           1)flex shrink
+           2)flex grow
+           3)order
+           4)align self
+           5)flex-basis */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+       
+        .container{
+            height: 400px;
+            width: 400px;
+            background-color:lightpink;
+            border: 2px solid black;
+            /* Flex containers properties */
+            display: flex;
+            /* by default flex direction will be row */
+            flex-direction: row;
+            /* flex-direction: row-reverse; */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            
+            justify-content: start;
+            /* justify-content: center; */
+            /* justify-content: end; */
+            /* justify-content: space-around; */
+            /* justify-content: space-evenly; */
+            /* justify-content: space-between; */
+
+            align-items: start;
+            /* align-items: center; */
+            /* align-items: end; */
+
+            /* If there are more number of item then wrap property will brings the items in next line */
+            flex-wrap: wrap;
+            /* flex-wrap: nowrap; */
+            /* flex-wrap:wrap-reverse; */
+            
+            /* work in case of more line content */
+            align-content: flex-start;
+            /* align-content:first baseline; */
+            /* align-content: flex-end; */
+        }
+        .box{
+            height: 50px;
+            width: 50px;
+            border: 2px solid black;
+            margin: 2px;
+        }
+        /* items property */
+        .box1{
+            background-color: darkcyan;
+            /* shrink with 2times speed of other */
+            /* flex-shrink:3; */
+            /* order: 5; */
+            
+        }
+        .box2{
+           background-color: darkgoldenrod; 
+           /* flex-grow: 2; */
+        }
+        .box3{
+            background-color:darkgrey;
+            /* order: -1; */
+            /* flex-basis: 200px; */
+            
+        }
+        .box4{
+            background-color: darkmagenta;
+            /* align-self: flex-end; */
+            /* align-self: flex-start; */
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <h2>Flex Box</h2>
+    <p>Flex box is a one dimensional layout that arrange the data in rows or column</p>
+    <div class="container">
+        <div class="box box1">item 1</div>
+        <div class="box box2">item 2</div>
+        <div class="box box3">item 3</div>
+        <div class="box box4">item 4</div>
+        <!-- In case of Wrap and align content -->
+        <!-- <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div> 
+         <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div>
+        <div class="box box4">item 4</div>  -->
+    </div>
+</body>
+</html>

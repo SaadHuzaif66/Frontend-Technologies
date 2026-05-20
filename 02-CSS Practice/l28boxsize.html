@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box-Size</title>
+    <style>
+        .box{
+            height: 150px;
+            width: 150px;
+            border: 2px solid black;
+        }
+        .box1{
+            /* box sizing-content box will not include the padding and border in the dimensions .It is deafault  */
+            background-color: darkcyan;
+            padding: 5px;
+            margin: 5px;
+            box-sizing: content-box;
+        }
+        .box2{
+            /* box sizing- border box will include the padding and border size in the dimension i.e in the  height and width so that is the size of the box has decrease */
+            background-color: darkgoldenrod;
+            padding: 5px;
+            margin: 10px;
+            box-sizing:border-box ;
+            /* if two box has different margin the max margin is consider */
+        }
+    </style>
+</head>
+<body>
+    <h2>Box-Size</h2>
+    <div class="box1 box">first Box</div>
+    <div class="box2 box">Second Box</div>
+</body>
+</html>

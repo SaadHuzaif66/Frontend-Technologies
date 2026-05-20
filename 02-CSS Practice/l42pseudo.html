@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+        .btn{
+           height: 50px; 
+           width: 110px; 
+           margin: 20px;
+
+        }
+        /* hover is the current state  */
+        .btn:hover{
+            height: 80px;
+            width: 140px;
+            background-color: darkcyan;
+            /* border: 1px solid blue; */
+            font-size: 20px;
+            border-radius: 10px;
+            
+        }
+        /* Active is the after clicking the button state*/
+        .btn:active{
+            background: darkmagenta;
+            color: mediumpurple;
+        }
+    </style>
+</head>
+<body>
+    <button class="btn">Click Me</button>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        .card-container {
+            height: 100vh;
+            width: 100vw;
+            background-color: rgb(45, 117, 117);
+            border: 5px solid black;
+             display: flex; 
+             justify-content: center; 
+             align-items: center; 
+
+
+
+        }
+        .cards{
+            height: 280px;
+            width: 300px;
+            border: 2px solid black;
+        }
+        .card1{
+           background-color: purple;
+            display: flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+           
+           
+
+        }
+        .heading{
+            text-align: center;
+        }
+        .para{
+            text-align: center;
+        }
+
+
+                 .card2 img{ 
+            height: 100%;
+            width: 100%;
+            
+        } 
+        .rating{
+            display: flex;
+            flex-direction:row;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card-container">
+        <div class="card1 cards">
+            <div class="heading">
+                <h2>Get Insights that help your business grow</h2>
+            </div>
+
+            <div class="para">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo vel alias minus exercitationem sunt expedita placeat amet iste id obcaecati.</p>
+            </div>
+            <div class="rating">
+                <div class="review1">
+                    <h2>10K+</h2>
+                    <p>Unpaid Users</p>
+                </div>
+                <div class="review2">
+                    <h2>214</h2>
+                    <p>Paid Users</p>
+                </div>
+                <div class="review3">
+                    <h2>12M+</h2>
+                    <p>Views</p>
+                </div>
+            </div>
+            
+        </div>
+        <div class="card2 cards">
+ <img src="/Assets/images/book.jpg" alt=""> 
+        </div>
+    </div>
+</body>
+
+</html>

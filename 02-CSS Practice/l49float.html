@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float and Clear</title>
+    <!-- Float and clear is used to positioned the items ont the left and right side -->
+     <style>
+.conatiner{
+    height: 400px;
+    border: 2px solid black;
+    background-color: beige;
+}
+.warrior{
+    height: 150px;
+    float: right;
+}
+.saad{
+    height: 190px;
+    /* float:right; */
+    float:left;
+    /* clear: right; */
+}
+.container2{
+        border: 2px solid black;
+        overflow: auto;
+
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    /* this is called as margin collapsed where the box gets over flow to control these we need to use overflow property in parent conatiner*/
+    float: right;
+    /* float: left; */
+    
+
+}
+.box1{
+    background-color: magenta;
+
+}
+.box2{
+    background-color: darkcyan;
+    /* float: right; */
+}
+.box3{
+    background-color: darkgoldenrod;
+    /* float: right; */
+}
+</style>
+</head>
+<body>
+    <div class="conatiner">
+        <img class="warrior"   src="/Assets/images/warrior.avif" alt="saad_imag">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt quae ut cumque magnam quod aliquam doloribus nostrum distinctio sit. Voluptate dicta magnam ducimus veritatis optio distinctio voluptates voluptatum esse iste labore maxime numquam temporibus, debitis, tempora quaerat blanditiis aliquid, doloribus dolore commodi? Adipisci illo, voluptatem laudantium vero exercitationem ad magnam, ex ipsam repudiandae aperiam porro unde ipsum natus quaerat enim laboriosam fugit earum? Architecto nemo sapiente molestiae rem eligendi enim quidem debitis sit iusto, illum asperiores veniam nisi aut autem quibusdam accusantium ullam nihil soluta consequatur velit repudiandae sunt voluptatum nobis! Quos qui modi neque ea, ipsam ad, expedita veniam praesentium corrupti nam nulla architecto voluptas optio inventore amet reiciendis magnam est eligendi ducimus temporibus velit deleniti hic quia distinctio! Ea itaque voluptas aliquid voluptatibus? Quas vitae at quasi veritatis rem voluptate obcaecati ut illo? Pariatur aperiam dolor voluptates, vitae optio perferendis dolorem libero autem, assumenda vel officia culpa quo sed! Placeat officiis eius error vitae ipsum illo voluptate odio voluptatem, possimus, mollitia numquam obcaecati molestiae inventore nisi nostrum debitis quas. Fugiat aut voluptates dolorem quae, nisi exercitationem facere esse vero numquam asperiores architecto illo similique, distinctio ducimus, fugit sapiente sed nostrum laborum magni! Nobis accusantium ratione sint rerum. Enim.</p>
+        <img class="saad"  src="/Assets/images/saad.jpg" alt="">
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi pariatur aliquam ea et! Tenetur labore, ut quisquam deleniti quo error id accusamus. Quas beatae, voluptatem reprehenderit ipsum iste porro. Assumenda rem magni commodi! Ex animi cumque aliquid autem nulla dolorum eius, ipsum pariatur nihil maxime quia nobis recusandae excepturi earum.  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit sequi aperiam cum harum delectus alias placeat libero officia! Et labore, earum ullam ducimus quos in pariatur? Consequatur consectetur totam soluta recusandae animi amet aperiam vero voluptatibus, obcaecati eum quod sapiente quas. Delectus, eius voluptate magnam iure dolor cum quibusdam maiores, porro ipsum reprehenderit quam commodi quos aspernatur facilis sapiente molestiae, deleniti nisi architecto? Magnam, esse magni enim quia expedita ducimus pariatur quasi iure aut error mollitia officiis labore quas voluptas debitis nam veniam, temporibus asperiores minus cumque. In nesciunt laborum temporibus error est blanditiis qui commodi. Dolorem est modi beatae.</p>
+    </div>
+    <br>
+    <hr>
+
+    <div class="container2">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+    </div>
+</body>
+</html>

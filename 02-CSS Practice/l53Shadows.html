@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box and Text shadow</title>
+    <Style>
+        .container
+        {
+            border: 2px solid blue;
+            background-color: bisque;
+            width: 80vw;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .box{
+            border:2px solid black;
+            margin: 2px;
+            height: 200px;
+            width: 200px;
+            background-color: white;
+            /* box shadow:x-offset y-offset blur spread color */
+            /* xybsc */
+            box-shadow:10px 5px  red ;
+            /* box-shadow:-20px -5px  red ; */
+            /* box-shadow:10px 5px 12px  red ; */
+            /* box-shadow:10px 5px 12px 50px  red ; */
+            /* box-shadow: inset 20px 15px  red ; */
+            /* box-shadow:10px 5px red,20px 30px magenta ; */
+            text-align: center;
+
+        }
+        p{
+            font-size: 30px;
+            text-shadow: 2px 2px green;
+            text-shadow: 2px 2px 3px green;
+            text-shadow: 4px 4px green,12px 12px 8px magenta;
+        }
+
+    </Style>
+</head>
+<body>
+    
+    <div class="container">
+        
+        <div class="box">
+            <p>Hello Saad</p>
+        </div>
+
+        
+    </div>
+    
+</body>
+</html>
