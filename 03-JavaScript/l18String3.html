@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings 3</title>
+</head>
+
+<body>
+    <ol>
+        <li>slice()</li>
+        <li>subStr()</li>
+        <li>subString()</li>
+        <li></li>
+    </ol>
+
+    <script>
+        // slice() :it will take two parameter start and end index
+        //Start index include hota hai ✅
+        //End index include nahi hota ❌
+        let name = "Huzaif";
+        console.log(name);
+        console.log(name[1])
+        console.log(name[4])
+        console.log(name.slice(0, 3)); //it will present 0,1,2  and 3 is excluded
+        console.log(name.slice(3, 6));//6 index is excluded
+
+        // negative index
+        let p='javascript'
+        console.log(p.slice(-6)); //-6 exclude 
+        console.log(p.slice(4));//start index
+
+
+
+        // substring:return the part of string
+        // substring(start,end)
+        // doex not support negatice index
+
+        let prog="Programming";
+        console.log(prog.substring(0,4));//4 excluded
+        console.log(prog.substring(-2));//negative not suppoerted
+        console.log(prog.substring(6));//start index till last
+
+
+        // substr:it also return the part of string
+        // support  negative values also 
+        // it is a old method which is depricted
+
+        let str="huzaif";
+        console.log(str.substr(0,4));  //last index excluded
+        console.log(str.substr(-5)); //support negative index
+
+
+        // string practice
+        // slice()
+        let str1="javascript"
+        console.log(str1)
+        console.log(str1.slice(0,4));
+        console.log(str1.slice(0,7));
+
+        let str2="Hello world"
+        console.log(str2.slice(2));
+        console.log(str2.slice(-1));
+        console.log(str2.slice(-5));
+        // slice will accept negative index and negative index starts with -1;
+        // negative index can have only one agument
+
+        //substr()
+        let str3="My name is khan";
+        console.log(str3.substr(0,10)); 
+        console.log(str3.substr(1)); 
+        console.log(str3.substr(-1)); 
+        console.log(str3.substr(-5));
+        
+        // substring
+        let str4="welcome saad"
+        console.log(str4.substring(1,7))
+        console.log(str4.substring(1))
+        // negative index is not supported
+
+    </script>
+</body>
+
+</html>

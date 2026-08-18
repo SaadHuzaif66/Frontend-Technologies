@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+
+<body>
+    <h1>Object</h1>
+    <p>Objects are the real world entity</p>
+    <p>Object is a collection of key value pairs</p>
+    <script>
+
+        // objetcs
+        let obj = {
+            name: "huzaif",
+            age: 24,
+            city: "bangalore",
+            rollno: 45
+
+        };
+        console.log(obj);
+        console.log(obj.hasOwnProperty("name"));
+        console.log(obj.hasOwnProperty("country"));
+        console.log(Object.keys(obj))
+        console.log(Object.values(obj))
+
+        // object can be acess by two ways 
+        // 1)dot notation
+        console.log(obj.name);
+        console.log(obj.age);
+
+        // 2) bracket notation with double quotes
+        console.log(obj["city"]);
+        console.log(obj["rollno"]);
+
+        // adding property
+        obj.state = "karnataka";
+        console.log(obj)
+
+
+        // updating property
+        obj.city = "raichur";
+        console.log(obj);
+        obj.age = 23;
+        console.log(obj);
+
+        // deleting property    
+        delete obj.age;
+        console.log(obj);
+
+
+        // object with array
+        let obj2 = {
+            name: "saad",
+            age: 24,
+            marks: [98, 88, 67, 95, 78]
+        }
+        console.log(obj2);
+        console.log(obj2.name);
+        console.log(obj2.marks);
+        console.log(obj2.marks[0]);
+        console.log(obj2.marks[0]);
+        console.log(obj2.marks[1]);
+        console.log(obj2.marks[2]);
+
+        // array of objects
+        let arr = [
+            obj2 = {
+                name: "taufeeq",
+                age: 23
+            },
+
+            obj3 = {
+                name: "bilal",
+                age: 20
+            }
+
+        ];
+        console.log(arr)
+        console.log(arr[0])
+        console.log(arr[0].name)
+        console.log(arr[1])
+        console.log(obj2.name)
+        console.log(obj3.name)
+
+        // function inside object
+        //if the function is stored inside the object then it is called as method
+        let obj4 = {
+            name: "Huzaif",
+            age: 24,
+            greet: function () {
+                console.log("hello " + this.name)
+            }
+        }
+        console.log(obj4);
+        obj4.greet();
+
+        let car = {
+            name: "BMW",
+            model: 2016,
+            start: function () {
+                console.log("car started")
+            },
+            stop: function () {
+                console.log("car stopped")
+            }
+        }
+        console.log(car);
+        console.log(car.name);
+        console.log(car.model);
+        car.start();
+        car.stop();
+
+        // this keyword refer to the current object inside object
+        let details = {
+            name: "saad",
+            course: "BCA",
+            greet: function () {
+                console.log("hello " + this.name + " you are pursuing " + this.course)
+            }
+        }
+        console.log(details);
+        details.greet();
+
+        // using arrow function
+        details2 = {
+            name: "taufeeq",
+            greet: () => {
+                console.log("hello " + this.name)
+            }
+        }
+        details2.greet();
+        // in the above arrow function only hello will be printed bcoz arrow function does not have this keyword
+
+        // this keword with nested function
+        let std = {
+            name: "huzaif",
+
+            f: function () {
+                console.log(this.name)
+
+                function inner() {
+                    console.log(this.name)//undefined
+
+                }
+                inner();
+            }
+
+        }
+        std.f();
+        // only outer function will have this keyword bcoz it is call with .object inside function is separately call without obj.
+
+
+        // normal function arrow function
+        let std2 = {
+            name: "aftab",
+
+            show: function () {
+                console.log(this.name);
+
+                const outer = () => {
+                    console.log(this.name);
+                };
+
+                outer();
+            }
+        };
+
+        std2.show();
+
+        // the output appears two times bcoz arraw function borrow this from function
+
+
+        // freeze will stop adding ,deleting and updatingthe properties
+        let obj5={
+            name:"abhi"
+        };
+        console.log(Object.freeze(obj5));
+        obj5.loc="bangalore";
+        console.log(obj5)
+        // isfrozen()
+        console.log(Object.isFrozen(obj5))
+
+        // seal()
+        // seal prevent adding deleting but allow updaing
+        let obj6={
+            name:"tanveer"
+        }
+        console.log(Object.seal(obj6))
+        obj6.loc="Bangalore";
+        console.log(obj6);
+        obj6.name="dhanush"
+        console.log(obj6);
+        // isSelaed()
+        console.log(Object.isSealed(obj6));
+
+        // 2nd way to create an object usinf new keyword
+        let obj7=new Object();
+        obj7.name="bilal";
+        obj7.age=20;
+        console.log(obj7);
+
+        // using constructor
+        function Student(name,age){
+            this.name=name;
+            this.age=age;
+
+        }
+        let st1=new Student("faisal",26)
+        console.log(st1);
+
+        // using class
+        class Student2{
+            constructor(name,age){
+                this.name=name;
+                this.age=age;
+            }
+
+        }
+        let student=new Student2("abbu",30);
+        console.log(student)
+    </script>
+
+
+</body>
+
+</html>

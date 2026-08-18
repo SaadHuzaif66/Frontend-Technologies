@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+
+<body>
+    <h2>Promise</h2>
+    <p>Promise is an object in javascript that represent the eventual completion or failure of asynchronous task</p>
+    <p>promise has 3 states</p>
+    <ol>
+        <li>Pending</li>
+        <li>Fullfilled</li>
+        <li>reject</li>
+    </ol>
+    <!-- syntax -->
+    <!-- let promise = new Promise((resolve, reject) => {  }) -->
+
+    <script>
+        // pending state
+        let promise = new Promise((resolve, reject) => {
+
+        });
+        console.log(promise);//pending state
+
+        // fullfilled state
+        let p2 = new Promise((resolve, reject) => {
+
+            resolve("promise resolve ")
+
+        });
+        console.log(p2);
+
+        // reject:we need to handle other wise it will be uncaught error
+        // let p3 = new Promise((resolve, reject) => {
+
+        //     reject("promise reject")
+        // });
+        // console.log(p3);
+
+
+
+        // handling  promises resolve and reject using then and cath method
+        let p4 = new Promise((resolve, reject) => {
+            resolve("data fetch")
+
+        });
+        console.log(p4)
+
+        p4.then((data) => {
+            console.log(data)
+        })
+
+        let p5 = new Promise((resolve, reject) => {
+            reject("data reject")
+        });
+        console.log(p5);
+
+        p5.catch((err) => {
+            console.log(err);
+        })
+
+        // handling promises resolve with time interval 
+        // Asynchronous code
+        let p6 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+                resolve("Pizza delivered and request resolve🫡.")
+            }, 5000);
+
+        });
+        p6.then((msg) => {
+            console.log(msg);
+        })
+
+        // handling promises reject with time interval
+        //ascynchronous code
+        let p7 = new Promise((resolve, reject) => {
+
+            setTimeout(() => {
+                reject("order cancel your request rejected")
+
+            }, 2000);
+        });
+        p7.catch((error) => {
+            console.log(error)
+
+        })
+        // p7.finally(()=>{
+        //     console.log("I am finally")
+        // })
+
+
+        // example with then ,catch and finally together
+        let order = new Promise((resolve, reject) => {
+
+            let restaurantOpen = false;
+
+            if (restaurantOpen) {
+                resolve("🍕 Pizza Delivered");
+            } else {
+                reject("❌ Restaurant Closed");
+            }
+
+        });
+
+        order
+            .then((msg) => {
+                console.log(msg);
+            })
+            .catch((err) => {
+                console.log(err);
+            })
+            .finally(() => {
+                console.log("🙏 Thank you for using Swiggy");
+            });
+
+
+
+        // .then chaining
+        let pm = new Promise((resolve, reject) => {
+            resolve(10);
+        }).then((num) => {
+            console.log(num);
+            return num + 10;
+        }).then((num2) => {
+            console.log(num2);
+            return num2 + 10;
+        }).then((finalresult) => {
+            console.log(finalresult);
+        })
+
+
+        
+
+
+    </script>
+</body>
+
+</html>
+Yaad rakhne ka Golden Rule ⭐
+
+Execution order hamesha:
+
+1. Synchronous Code
+2. Microtasks (Promise.then, catch, finally, queueMicrotask)
+3. Macrotasks (setTimeout, setInterval, DOM Events)

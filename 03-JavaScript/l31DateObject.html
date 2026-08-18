@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Object</title>
+</head>
+
+<body>
+
+    <h2>Date</h2>
+    <p>Date object in javascript is used to work with dates and times</p>
+    <p>date object is created using new keyword and return current date and time</p>
+    <script>
+        let date = new Date();
+        console.log(date);
+        console.log(date.getFullYear());//returns year
+        console.log(date.getMonth());//returns month
+        console.log(date.getDay());//returns day
+        console.log(date.getDate());//returns date
+        console.log(date.getHours());//returns hours
+        console.log(date.getMinutes());//returns minutes
+        console.log(date.getSeconds());//returns seconds
+        console.log(date.getMilliseconds());//returns milliseconds
+
+        let birthday=new Date(2003,12,14);
+        console.log(birthday)
+
+        // greeting
+        let hours=new Date().getHours();
+        if(hours<12){
+            console.log("good Morning")
+        }else if(hours<18){
+            console.log("good Afternoon")
+        }else{
+            console.log("good night")
+        }
+
+        let now=new Date();
+        console.log(now.getHours()+":"+now.getMinutes()+":"+now.getSeconds())
+
+    </script>
+</body>
+
+</html>

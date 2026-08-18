@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Object</title>
+</head>
+
+<body>
+    <h2>Event Object</h2>
+    <p>When ever an event occurs on the browser js creates an object</p>
+    <button id="btn">click me</button>
+
+    <script>
+
+        let btn = document.querySelector('#btn');
+        btn.addEventListener("click", (e) => {
+            console.log(e);//object
+        });
+
+        btn.addEventListener("click", (e) => {
+            console.log(e.target);//target element
+        });
+    
+        btn.addEventListener("click", (e) => {
+            console.log(e.type);//event type like click..
+        });
+        
+        btn.addEventListener("click", (e) => {
+            console.log(e.key);
+        });
+    
+    </script>
+</body>
+
+</html>

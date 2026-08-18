@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Asynchronous code</h2>
+    <p>A code that will take more time to execute,so the js wont wait for that code it will execute it below code</p>
+    <p>It is a technique that executes the long running code without blocking the main thread</p>
+    <p>This prevent the application being freezing</p>
+
+
+    <script>
+        // aysnchronous :A code that will take time to execute the task but it does not stop the execution of other code.
+
+        console.log("start");
+        // asynchronous code
+        setTimeout(() => {
+            console.log("Executing after 5 sec")
+
+        }, 5000);
+        console.log("end");
+
+        // asynchronous
+        console.log("again started")
+        setTimeout(() => {
+            console.log("Executing after 3 sec")
+
+        }, 3000);
+        console.log(" again end");
+
+
+        // setInterval:which will executes continously
+        // console.log("hi")
+        // setInterval(() => {
+        //     console.log("Continously executed after 2sec")
+        // }, 2000);
+
+    </script>
+
+    <!-- Kaun kaun asynchronous hote hain?
+
+           Mostly ye
+           
+           setTimeout()
+           
+           setInterval()
+           
+           fetch()
+           
+           API call
+           
+           Database
+           
+           File reading
+           
+           Image loading -->
+</body>
+
+</html>

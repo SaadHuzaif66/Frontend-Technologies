@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+    </style>
+</head>
+
+<body>
+    <fieldset>
+        <legend>Login form</legend>
+
+        <form action="" id="form">
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="enter name">
+            <br>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="enter password">
+            <br>
+            <br>
+            <button id="btn">submit</button>
+
+        </form>
+    </fieldset>
+
+    <script>
+        let btn = document.querySelector("#btn");
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+
+                // fetching name and password
+                let username = document.querySelector("#username");
+                let password = document.querySelector("#password");
+
+               
+                // creating obj
+                let details = {
+                    username: username.value,
+                    password: password.value
+                };
+
+                // save logindetails in local storage
+                localStorage.setItem("details", JSON.stringify(details));
+
+                alert("Login details saved successfully!");
+                console.log(details);
+
+              // making  input empty after submit
+                username.value="";
+                password.value=""
+
+            });
+    
+    </script>
+</body>
+
+</html>

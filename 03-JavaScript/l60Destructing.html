@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructing</title>
+</head>
+
+<body>
+    <h2>Destructing</h2>
+    <p>It is the process of extracting the data from the array and object and storing into a separate variables</p>
+    <p>for object we cannot use different variable names we must use same names</p>
+    <p>for array we can use different variables name</p>
+
+    <script>
+        // using object
+        let obj = {
+            name: "saad",
+            age: 24
+        };
+        console.log(obj);
+
+        // extracting the data from object
+        let { name, age } = obj;
+        console.log(name);
+        console.log(age);
+
+
+        // usig array
+        console.log("Extracting the data from object")
+        let arr = [10, 20, 30];
+        console.log(arr);
+
+        // extracting data from array   
+        console.log("Data extracted from array")
+        let [v1, v2, v3] = arr;
+        console.log(v1);
+        console.log(v2);
+        console.log(v3);
+
+        // skipping value
+        console.log("skipping the value")
+        let [a, , c] = arr;
+        console.log(a)
+        console.log(c)
+
+        // example of taking different var names for object
+        let object = {
+            name: "shaik",
+            age: 23,
+
+        };
+
+        // Wrong way
+        // Object property names must match
+        let { nm, ag } = object;
+        console.log(nm)//undefined
+        console.log(ag)//undefined
+
+        // we cam change the object variable name
+        let o = {
+            name: "taufeeq",
+            age: 23
+        };
+        let { name: Myname, age: Myage } = o;
+        console.log(Myname);
+        console.log(Myage);
+
+        // we can give default value
+        let myobj = {
+            college: "Ame"
+        };
+        let { college, regno = 45 } = myobj;
+        console.log(college);
+        console.log(regno);
+
+        // real life project fake api
+        let product = {
+            tname: "T-shirt",
+            brand: "being human",
+            price: 400,
+        };
+
+        let { tname, brand, price } = product;
+        console.log(tname)
+        console.log(brand)
+        console.log(price)
+
+        let array = [10, 20, 30, 40, 50];
+
+        let [x, y, ...rest] = array; //3dotsand restoperator
+
+        console.log(x);      //10
+        console.log(y);      //20
+        console.log(rest);   //[30,40,50]
+
+
+        let student = {
+            nam: "Saad",
+            age: 24,
+            city: "Hyderabad"
+        }
+
+        let { nam, ...details } = student;
+
+        console.log(nam);
+        console.log(details);
+
+        // nested object destructing
+
+        let emp = {
+            enm: "aftab",
+            ea: 24,
+            address: {
+                city: "banagalore",
+                state: "karnataka"
+            }
+        };
+
+        let { enm, address: { city, state } } = emp;
+        console.log(enm)
+        console.log(city)
+        console.log(state)
+
+        // with afke store api
+        let prdt = {
+            title: "T-shirt",
+            prc: 499,
+            rating: {
+                rate: 4.8,
+                count: 500
+            }
+        };
+
+        let { title, prc, rating: { rate, count } } = prdt;
+
+        console.log(title);
+        console.log(prc);
+        console.log(rate);
+        console.log(count);
+
+    </script>
+</body>
+
+</html>

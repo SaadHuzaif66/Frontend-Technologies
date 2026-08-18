@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest and spread</title>
+</head>
+
+<body>
+    <h2>Rest and spread</h2>
+    <p>rest operator is used to collect remaining value array or object</p>
+    <p>rest operator contain three dots</p>
+    <p>Spread operator is used to split an array or object into individual elements.</p>
+    <script>
+
+        // Array Eamples
+        // use of rest
+        let num = [10, 20, 30, 40, 50, 60];
+        let [a, b, ...rest] = num;
+        console.log(rest);
+
+        // used of spread
+        let arr = [1, 2, 3, 4];
+        console.log(arr)
+        console.log(...arr)//split array into individual itmes
+
+        // copy array
+        let a1 = [10, 20, 30, 40];
+        let copyarr = [...a1];
+        console.log(copyarr);
+        console.log(...copyarr);
+
+
+        // merge array
+        let x = [1, 2];
+        let y = [3, 4];
+        let z = [...x, ...y];
+        console.log(z);//merge array
+        console.log(...z);
+
+        // object example
+
+        // copy obj
+        let o1 = {
+            name: "saad",
+            age: 24,
+
+        };
+        let o2 = { ...o1 };
+        console.log(o2);
+
+
+        // obj merge
+        let obj1={
+            name:"huzaif",
+        };
+        let obj2={
+            age:23
+        }
+
+        let obj3={
+            ...obj1,
+            ...obj2
+        };
+        console.log(obj3)
+    </script>
+</body>
+
+</html>
+| Rest Operator             | Spread Operator              |
+| ------------------------- | ---------------------------- |
+| Collects remaining values | Expands an array/object      |
+| Used in destructuring     | Used for copying and merging |
+| `let [a,...rest]=arr`     | `let copy=[...arr]`          |

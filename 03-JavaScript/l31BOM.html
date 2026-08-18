@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Browser object Model</h2>
+    <p>BOM allows js to interact with the browser.it can control things like size,location,history</p>
+    <p>The window object is the main entry point to interact with the bom features</p>
+    <ol>
+        <h2>Window Properties</h2>
+        <li>location</li>
+        <li>history</li>
+        <li>document</li>
+        <li>screen</li>
+        <li>navigator</li>
+        <li>innerheight</li>
+        <li>innerwidth</li>
+        <li>outer height</li>
+        <li>outer width</li>
+    </ol>
+    <script>
+        // window properties
+        console.log(window)
+        console.log(window.location)
+        console.log(window.screen)
+        console.log(window.history)
+        console.log(window.history.length)
+        console.log(window.navigator)
+        console.log(window.navigator.language)
+        console.log(window.navigator.onLine)
+        console.log(window.innerHeight)
+        console.log(window.innerWidth)
+        console.log(window.outerHeight)
+        console.log(window.outerWidth)
+        console.log(window.document)
+        console.log(window.screen.height)
+        console.log(window.screen.width)
+        console.log(window.screen.orientation)
+        console.log(window.location.pathname)
+        console.log(window.location.port)
+        console.log(window.location.host)
+        console.log(window.location.hostname)
+
+
+        // windows methods
+        // prompt:it help to take user input
+        // let userin=prompt("enter name");
+        // console.log(userin);
+        // alert
+        // alert("This is an alert")
+        // confirm
+        // var res=confirm("Do you want to continue")
+        // open
+        // window.open("https://www.exapmle.com","_blank");
+        // window.close();
+
+        // settimeout:it is used to hold the execution for a peroid of time
+        // executes only once
+        let s=setTimeout(()=>{
+            console.log("This msg will apear after 3sec")
+        },3000);
+
+        // ṭo stop interval
+        clearTimeout(s);
+
+
+        // setInterval:It will perform a same taks multiple time with a certain period of gap
+        // executes multiple times
+          let stop=setInterval(()=>{
+            let date=new Date().getSeconds();
+           console.log(date)
+        },1000)
+        // to stope interval
+        clearInterval(stop);
+        
+    </script>
+</body>
+
+</html>

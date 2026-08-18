@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Generate otp using a math.random</h2>
+    <script>
+
+        // formula
+        // Math.floor(Math.random() * N) + 1
+
+        // formula for random range
+        // Math.floor(Math.random() * (Maximum - Minimum + 1)) + Minimum
+
+
+        // generating random numbers bewteen 1 to 10
+        let num=Math.floor(Math.random()*10)+1
+        console.log(num)
+        // note if we want 1 to 10 then we need to ad+1
+
+
+        // generting a cube number
+        let cube=Math.floor(Math.random()*6)+1 //gene:1 to 6
+        console.log(cube)
+
+
+        // generate an otp
+        let otp=Math.floor(Math.random()*9000)+1000;
+        console.log("The 4 digit otp is ")
+        console.log(otp);
+
+
+        // generate a number between 100 to 900
+        let n=Math.floor(Math.random()*801)+100
+        console.log(n)
+
+        // generating an 6 digit otp
+
+        let otp2=Math.floor(Math.random()*900000)+100000;
+        console.log("The six digit opt is ")
+        console.log(otp2);
+
+
+    </script>
+</body>
+</html>

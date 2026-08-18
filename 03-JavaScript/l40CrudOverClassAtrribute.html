@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Over Class Attribute</title>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <a class="a"></a>
+    <img class="img">
+    <script>
+        // setAttribute
+        //getAttribute
+        //update=>setAttribute
+        //removeAttribute
+
+        // set attribute
+        let p=document.querySelector("p");
+        p.setAttribute("class","demo");
+        console.log(p);
+        p.setAttribute("id","test");
+        console.log(p);
+
+        //set href
+        let a=document.querySelector("a");
+        a.setAttribute("href","https://www.google.com");
+        console.log(a);
+        a.textContent="click me";
+
+        // set src and href
+        let img=document.querySelector("img");
+        img.setAttribute("src","cat.jpg");
+        img.setAttribute("alt","cat");
+        img.style.height="100px";
+
+        // getAttribute
+        console.log(p.getAttribute("class"));
+       console.log(p.getAttribute("id"));
+       console.log(a.getAttribute("href"));
+        console.log(img.getAttribute("src"));
+
+
+        // update attribut
+        a.setAttribute("href","https://www.youtube.com");
+        console.log(a);
+        p.setAttribute("class","pg");
+        console.log(p);
+        // img.src = "cat.jpg"; we can use this also
+
+        // removeAttribute
+        p.removeAttribute("class");
+        console.log(p);
+
+        // checkAttribute
+        console.log(p.hasAttribute("id"))
+        console.log(p.hasAttribute("class"))
+        console.log(img.hasAttribute("src"))
+        console.log(img.hasAttribute("alt"))
+
+
+    </script>
+</body>
+</html>

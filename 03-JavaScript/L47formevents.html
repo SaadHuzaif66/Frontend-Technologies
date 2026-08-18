@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+</head>
+
+<body>
+    <h2>Form Events</h2>
+    <form action="" id="fm">
+        <label for="">Usename:</label>
+        <input type="text" id="uname"> <br><br>
+        <label for="">password:</label>
+        <input type="password" id="pwd"> <br> <br>
+        <button type="submit" id="sbmt">submit</button>
+        <button type="reset" id="reset">reset</button>
+
+    </form>
+    <script>
+        let fm = document.querySelector("#fm");
+        let uname = document.querySelector("#uname");
+        let pwd = document.querySelector("#pwd");
+        let reset = document.querySelector("#reset")
+
+        // form events
+        // submit,reset,input,focus,change
+
+        // submit event
+        // when you click
+        fm.addEventListener("submit", (e) => {
+            // prevent the default behaviour of form submit
+            e.preventDefault();
+            // form object
+            console.log(e);
+
+            // fetching form data 
+            console.log(uname.value);
+            console.log(pwd.value);
+
+            // after fteching the data making form data empty
+            uname.value = "";
+            pwd.value = "";
+        });
+
+        // reset event
+        // all inputs becomes empty
+        fm.addEventListener("reset", () => {
+            console.log("reset");
+        });
+
+        // input event:enter the name by charcter by character
+        // Every single time the value changes
+        uname.addEventListener("input", () => {
+            console.log(uname.value)
+        });
+        
+
+        //change event:display the name after leaving 
+        // After typing is finished, click outside.
+        // input field
+        uname.addEventListener("change", () => {
+            console.log(uname.value)
+        });
+
+
+        // focus event:as soon as i clicked on name field it will focused on that field ,focused only once
+        uname.addEventListener("focus",()=>{
+            console.log("Named input is focused")
+        });
+
+        // blur event:The element loses focus.
+        // When you leave the input.
+        uname.addEventListener("blur", () => {
+            console.log("name is blurr")
+        });
+
+    </script>
+
+</body>
+
+</html>

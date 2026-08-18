@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Selector</title>
+</head>
+
+<body>
+    <!-- DOM selector is used to targey and acces the html elemnts -->
+    class"Para" id=""
+    <p class="para" id="p1">hello</p>
+    <p class="pg1" id="p2">Hi</p>
+    <p class="para" id="p3">Good Morning</p>
+    <p class="pg" id="p3">good night</p>
+    <p class="para" id="p4">welcome</p>
+    <script>
+        //  DOM selectors
+        // 1)getelementbyid
+        // target element return single element if first occurence
+        let p=document.getElementById("p1");
+        console.log(p);
+
+        // return the first occurence
+        let p1=document.getElementById("p3");
+        console.log(p1);
+
+
+        // 2)getelementbyclass
+        // returns collection of element with macthing class
+        let p3=document.getElementsByClassName("para");
+        console.log(p3);
+
+
+        // 3)getelementbytagename
+        // returns a collections
+        let p4=document.getElementsByTagName("p");
+        console.log(p4);
+
+        // 4)getelementbyname
+        // returns a collection
+        let p5=document.getElementsByName("p")
+        console.log(p5);
+
+        // 5)getelemetbyqueryselector
+        // returns a single element
+        let p6=document.querySelector(".para");
+        console.log(p6);
+        let p7=document.querySelector("#p3")
+        console.log(p7)
+        let p8=document.querySelector("p");
+        console.log(p8);
+
+
+        // 6)geteleemntbyqueryselectorall
+        // returns all elements
+        let p9=document.querySelectorAll(".para");
+        console.log(p9)
+        
+        let p10=document.querySelectorAll("#p3");
+        console.log(p10)
+        
+        let p11=document.querySelectorAll("p");
+        console.log(p11)
+
+
+    </script>
+</body>
+
+</html>

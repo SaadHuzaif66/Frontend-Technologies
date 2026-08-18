@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Arrays</h2>
+    <ol>
+        <li>slice</li>
+        <li>splice</li>
+        <li>concat</li>
+        <li>join</li>
+    </ol>
+    <script>
+
+        // slice:it is used to extract or the cut the array
+        // it take two argument first is included and lastindex is exluded
+
+        let fruits=["Apple","Banana","Mango","Grapes","Orange","Guava"];
+        console.log(fruits);
+        console.log(fruits.slice(1,5));
+        console.log(fruits.slice(1));
+        console.log(fruits.slice(-2));//take negative index starts from 1
+
+        //  splice :takes three parameter
+        //splice(start, deleteCount, newItems);
+        // splice will perform task 
+        // delete and add elements
+
+        let num=[20,30,40,50];
+        // delete 
+        console.log(num.splice(0,3)); //started with index 0 and deleted two items
+        console.log(num);//left items
+
+        // add items
+        console.log(num.splice(0,0,100)); //100 added at 0th index
+        console.log(num);//new array
+
+        console.log(num.splice(2,0,200,300,400,500));//added elements
+        console.log(num);//new array
+
+
+        let num2=[10,20,30,40];
+        console.log(num2.splice(1,1,[1000,2000,3000]));
+        console.log(num2);
+        // new array has been added
+
+
+        // replace
+        let n=['s','a','a','s'];
+        console.log(n.splice(3,3,'d'));
+        console.log(n);
+
+
+        // concat:combining two array into one single array
+
+        let a=[1];
+        let b=[2];
+        let c=[3];
+        console.log(a.concat(b,c));
+
+        // for concersion of array to string use join 
+        // string to array use split
+
+        let vegetable=["carrot","tomator","onion"];
+        console.log(vegetable);//array
+        console.log(vegetable.join(" "))//string
+        console.log(vegetable.join("-"))//string
+
+
+         </script>
+</body>
+</html>

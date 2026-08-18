@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<ol>
+    <li>foreach</li>
+    <li>map</li>
+    <li>filter</li>
+    <li>find</li>
+    <li>reduce</li>
+    <script>
+        // using foreach
+        let arr = [10, 20, 30, 40];
+        console.log("Printing using foreach loop")
+        arr.forEach((a) => {
+            console.log(a)
+        });
+
+        // printing using array function inside foreach loop
+        console.log("printing using function")
+        arr.forEach(function (a) {
+            console.log(a)
+        })
+
+        // using for loop
+        console.log("Printing using for loop")
+        for (let i = 0; i < arr.length; i++) {
+
+            console.log(arr[i]);
+        };
+
+
+        // map each time return a new array store and print 
+        // its like raw product from factory and returning new product
+        let num = [10, 20, 30, 40];
+        console.log(num);
+        let result = num.map((n) => {
+            return n * 2;
+        })
+        console.log(result);
+
+        // adding
+        let r = num.map((n) => {
+            return n + 10;
+        }
+        );
+        console.log(r);
+
+        let name = ["saad", "huzaif", "bilal", "taufeeq"];
+        let nms = name.map((nm) => {
+            return nm.toUpperCase();
+        });
+        console.log(nms);
+
+        // filter: it will filter the element based on some conditions 
+        // if the condition becomes true it return new array else reject element
+
+        let nums = [10, 20, 30, 40, 50, 9, 7, 3];
+        let even = nums.filter((e) => {
+            return e % 2 == 0
+        })
+        console.log(even);
+
+        let marks = [40, 50, 20, 60, 90, 80];
+        let finalmarks = marks.filter((m) => {
+            return m >= 50;
+        })
+        console.log(finalmarks);
+
+        let names = ["saad", "shaik", "abhi", "tousif"];
+        let finalnames = names.filter((fn) => {
+            return fn.startsWith("s")
+        });
+        console.log(finalnames);
+
+
+
+        // find: it will find the first occurence element  based on condition and return that element 
+        let n = [5, 7, 8, 2, 6];
+        let en = n.find((n) => {
+            return n % 2 == 0;
+        });
+        console.log(en);
+
+        let nm = ["saad", "Huzaif", "shaik"];
+        let fnms = nm.find((fnms) => {
+            return fnms.includes('a');
+        });
+        console.log(fnms);
+
+        let products = ["mouse", "monitor", "keyborad"];
+        let fp = products.find((fp) => {
+            return fp.startsWith('m');
+        });
+        console.log(fp);
+
+
+        // reduce: it is like a piggy(accumulator) bank which will be initially 0 and we goes on adding money(curent value) and later do retunr total money(acc+curr);
+
+
+        let money = [10, 20, 50, 60, 100, 500];
+        let mn = money.reduce((acc, curr) => {
+            return acc + curr;
+
+        }, 0);
+        console.log(mn);
+
+        let words = ["I ", "Love ", "JavaScript"];
+
+        let sentence = words.reduce((acc, current) => {
+
+            return acc + current;
+
+        });
+
+        console.log(sentence);
+
+        
+        // javascript practice
+        // for each
+        let ar=[10,20,30,40];
+        arr.forEach((ax)=>{
+            console.log(ax);
+        });
+
+        // map
+        ar=[30,40,50];
+        let res=ar.map((r)=>{
+            return r*2
+
+        })
+        console.log(res);
+
+        // filter
+        ar=[10,9,3,2];
+        let e=ar.filter((f)=>{
+            return f%2==0;
+        })
+        console.log(e);
+
+        // find
+        let nam=["saad","huzaif","mohammed"];
+        let na=nam.find((a)=>{
+ 
+            return a.startsWith('h')
+        });
+        console.log(na);
+
+        // reduce
+        ar=[10,20,30];
+        let ac=ar.reduce((acc,cur)=>{
+            return acc+cur
+
+        },10)
+        console.log(ac);
+        
+
+    </script>
+</ol>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ways to Execute Events</title>
+</head>
+<body>
+    <h1>Ways to execute events</h1>
+    <!-- using html attributes:directly assigned as event as an attribute in html element -->
+     <button onclick="fun()">clicke me</button>
+     <button id="btn">submit</button>
+     <button id="btn2">press</button>
+     <script>
+        function fun(){
+            console.log("event executed using html attribute")
+        };
+
+        // using DOM Properties
+        let btn=document.querySelector("#btn");
+        btn.onclick=function(){
+            console.log("event executed using dom properties")
+        }
+
+        // using Addeventlisteners
+        let btn2=document.querySelector("#btn2");
+        btn2.addEventListener("dblclick",(e)=>{
+            console.log("event executed using addevent listener")
+        })
+
+
+
+
+     </script>
+</body>
+</html>

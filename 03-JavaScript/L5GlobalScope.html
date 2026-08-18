@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Scope</title>
+</head>
+<body>
+    <h2>Global Scope</h2>
+    <p>Global scope which can be accessible from any where inside the function or inside the block</p>
+
+    <script>
+   let name="saad";
+   var age=24;
+
+//    can be accesed outside the function and block
+   console.log(name);
+   console.log(age)
+
+//    can be accessed inside function
+   function fun(){
+    console.log(name);
+    console.log(age);
+   }
+   fun();
+
+//    can be accesed inside block
+   if(true){
+    console.log(name)
+    console.log(age)
+   }
+
+
+      
+    </script>
+</body>
+</html>

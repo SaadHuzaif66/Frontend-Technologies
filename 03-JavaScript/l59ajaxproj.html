@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 25px;
+            /* border: 2px solid black; */
+            text-align: center;
+
+        }
+
+        .card {
+            border: 2px solid rgb(236, 225, 225);
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .2);
+        }
+
+        .card {
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+        }
+
+        .card img {
+            height: 180px;
+            width: 150px;
+            object-fit: contain;
+        }
+
+        .card h2 {
+            font-size: 16px;
+            margin: 15px 0;
+            height: 70px;
+            overflow-y: scroll;
+
+            /* Hide scrollbar */
+            scrollbar-width: none;
+            /* Firefox */
+            -ms-overflow-style: none;
+        }
+
+        .card p {
+            color: blue;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .card button {
+            /* padding: 10px; */
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            background: #ff9900;
+            cursor: pointer;
+            color: white;
+            transition: 0.3s;
+
+        }
+
+        .card button :hover {
+            background: #e68a00;
+            transform: scale(1.05);
+
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Amazon Clone</h2>
+
+    <div class="container">
+
+    </div>
+    <script>
+        async function fetchData() {
+            let response = await fetch("https://fakestoreapi.com/products");
+            let data = await response.json();
+            console.log(data);
+            data.forEach((product) => {
+                let container = document.querySelector(".container")
+                let card = document.createElement("div");
+                card.classList.add("card");
+                let img = document.createElement("img");
+                img.src = product.image;
+                let title = document.createElement("h2");
+                title.innerText = product.title;
+                let price = document.createElement("p");
+                price.innerText = "£" + product.price;
+                let btn = document.createElement("button");
+                btn.innerText = "Buy Now"
+
+                card.appendChild(img);
+                card.appendChild(title);
+                card.appendChild(price);
+                card.appendChild(btn);
+                container.appendChild(card);
+
+                btn.addEventListener("click", () => {
+                    alert("Product Added Successfully");
+                });
+
+                btn.addEventListener("click", () => {
+                    console.log(product);
+                });
+                btn.addEventListener("click", () => {
+                    alert(product.title + " Added to Cart");
+                });
+
+
+            });
+        }
+        fetchData();
+    </script>
+</body>
+
+</html>

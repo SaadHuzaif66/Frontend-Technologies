@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p id="p1">lorem1</p>
+    <p id="p2">lorem2</p>
+    <p id="p3">lorem3</p>
+
+    <!-- removeChild() -->
+<div class="container">
+    <h2>Hello Saad</h2>
+</div>
+    <script>
+        // delete operation using remove
+        let p=document.querySelector("#p1");
+        p.remove();
+
+        let p3=document.querySelector("#p3");
+        p3.remove();
+
+        // removeChild()
+        let container=document.querySelector(".container");
+        let heading=document.querySelector("h2");
+        container.removeChild(heading);
+        
+    </script>
+</body>
+</html>

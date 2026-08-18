@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mouse events</title>
+</head>
+<body>
+    <h2>mouse events</h2>
+    <button id="btn" >click me</button>
+    <script>
+        let btn=document.querySelector("#btn");
+        
+        // inline event
+        function fun(){
+            console.log("inline mouse event")
+        };
+
+        // addeventListeners
+        btn.addEventListener("click",(e)=>{
+            console.log("Click event")
+        });
+
+        btn.addEventListener("dblclick",()=>{
+            console.log("double click event")
+        });
+
+        btn.addEventListener("mousedown",()=>{
+            console.log("mouse down")
+        });
+
+        btn.addEventListener("mouseup",()=>{
+            console.log("mouse up")
+        });
+
+        btn.addEventListener("mouseover",()=>{
+            console.log("mouse over")
+        });
+
+        btn.addEventListener("mouseleave",()=>{
+            console.log("mouse leave")
+        });
+
+
+    </script>
+</body>
+</html>

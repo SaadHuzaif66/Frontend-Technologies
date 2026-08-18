@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" placehold="enter name" class="username"> <br><br>
+    <button id="btn">submit</button>
+    <p class="result"></p>
+    
+    <script>
+        let input=document.querySelector(".username");
+        let btn=document.querySelector("#btn");
+        let result=document.querySelector(".result");
+
+        btn.addEventListener("click",()=>{
+
+            let user=input.value;
+            console.log(user);
+
+            //trim
+            console.log(user.trim());
+
+            //touppercase
+            console.log(user.toUpperCase())
+
+            // convert to arry
+            console.log(user.split(""));
+
+            if(user.includes("saad")){
+                result.textContent="username contains saad"
+            }else{
+                result.textContent='username doex not contain saad';
+            }
+
+        
+
+        })
+    </script>
+</body>
+</html>
+
+<!-- | HTML Element | Property to Get Value          |
+| ------------ | ------------------------------ |
+| `<input>`    | `.value`                       |
+| `<textarea>` | `.value`                       |
+| `<select>`   | `.value`                       |
+| `<p>`        | `.innerHTML` or `.textContent` |
+| `<div>`      | `.innerHTML` or `.textContent` | -->

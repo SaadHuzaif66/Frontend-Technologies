@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Propagation execution</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            padding: 30px;
+            background-color: goldenrod;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+
+        }
+
+        ;
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <button>click</button>
+    </div>
+
+    <script>
+        let container = document.querySelector(".container");
+        let btn = document.querySelector("button");
+        let body = document.body;
+
+
+        // bubble phase
+        // body.addEventListener("click",()=>{
+        //     console.log("body click")
+        // })
+
+        // container.addEventListener("click",()=>{
+        //     console.log("parent click")
+
+        // });
+
+        // btn.addEventListener("click",(e)=>{
+        // e.stopPropagation(); //if we cant to stop propagation here itself
+        //     console.log("child is clicked")
+
+        // });
+
+
+        // capturing phase
+        // body.addEventListener("click", (e) => {
+        //     // e.stopPropagation();//if we want to stop the propagation 
+        //     console.log("body click")
+        // }, true)
+
+        // container.addEventListener("click", () => {
+        //     console.log("parent click")
+
+        // }, true);
+
+        // btn.addEventListener("click", () => {
+        //     console.log("child is clicked")
+
+        // }, true);
+
+
+        body.addEventListener("click",()=>{
+        console.log("Body Capture");
+        }, true);
+
+        container.addEventListener("click", () => {
+            console.log("Container Capture");
+        }, true);
+
+        btn.addEventListener("click", () => {
+            console.log("Button Capture");
+        }, true);
+
+        body.addEventListener("click", () => {
+            console.log("Body Bubble");
+        });
+
+        container.addEventListener("click", () => {
+            console.log("Container Bubble");
+        });
+
+        btn.addEventListener("click", () => {
+            console.log("Button Bubble");
+        });
+        // To make an element listen during the capturing phase,
+        // pass true as the third argument of addEventListener().
+        // we can use e.stopPropgation to stop th event
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h2 id="h2">Hello world</h2>
+    <p id="p1">Lorem ipsum dolor sit amet consectetur.</p>
+    <p id="p2">Lorem, ipsum.</p>
+    <p id="p3">Lorem, ipsum.</p>
+
+    <!-- innettext exapmle -->
+     <div id="box">
+    Hello
+    <span style="display:none">Saad</span>
+
+</div>
+
+    <script>
+        // let read and update 
+        // read
+        let h = document.querySelector("#h2");
+        console.log(h)
+        let p = document.querySelector("#p3");
+        console.log(p)
+
+        // textContent
+        // now perform the update operation
+        // target the element which u want to update
+        let heading = document.querySelector("#h2");
+        heading.textContent = "Content updated using text content property";
+        let p1=document.getElementById("p1");
+        p1.textContent="<h1>hello world</h2>"
+
+
+        // innerHtml
+        // render the tag also ,it will nest tag like p>b>content
+        let para = document.querySelector("#p2");
+        para.innerHTML = "<h2>hello java script</h2>";
+
+        //innerHText:inner html does not display the hidden text 
+        let p3=document.getElementById("p3")
+        // p3.innerText="<b>hello duniya</b>"
+        p3.innerText="hello duniya";
+        let box=document.querySelector("#box")
+        console.log(box.textContent)
+        console.log(box.innerHTML)
+        console.log(box.innerText)
+    </script>
+</body>
+
+</html>

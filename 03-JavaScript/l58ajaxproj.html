@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            /* border: 2px solid black; */
+
+        }
+
+        .card {
+            width: 250px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .2);
+            text-align: center;
+        }
+
+        .card img {
+            width: 150px;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin: 10px 0;
+            height: 60px;
+        }
+
+        .card p {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Fake Store Api Product</h2>
+    <div class="container">
+
+    </div>
+
+    <script>
+
+        async function getProduct() {
+            try {
+                let response = await fetch("https://fakestoreapi.com/products");
+                let data = await response.json();
+                console.log(data)
+                let container = document.querySelector(".container")
+
+                data.forEach((product) => {
+                    let card = document.createElement("div");
+                    card.classList.add("card");
+                    let img = document.createElement("img");
+                    let title = document.createElement("h2");
+                    let price = document.createElement("p");
+                    img.src = product.image;
+                    title.innerText = product.title;
+                    price.innerText = "£" + product.price;
+                    card.appendChild(img);
+                    card.appendChild(title);
+                    card.appendChild(price);
+                    container.appendChild(card);
+                });
+            } catch (error) {
+                console.log(error);
+            }
+        };
+        getProduct();
+
+
+    </script>
+</body>
+
+</html>

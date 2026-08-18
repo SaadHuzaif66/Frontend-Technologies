@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Over Class</title>
+</head>
+<body>
+    <h1 class="demo">Crud over class</h1>
+    
+    <script>
+        // create or add:it will add the new class to the element
+        let h1=document.querySelector(".demo");
+        h1.classList.add("demo1");
+        h1.classList.add("demo2");
+        console.log(h1);
+
+        // contains: check whether the class exist or not
+        // returns true or false
+        console.log(h1.classList.contains("demo"));
+        console.log(h1.classList.contains("demo2"));
+        console.log(h1.classList.contains("dem"));
+
+        // remove:it will remove the class if exist
+        h1.classList.remove("demo2");
+        console.log(h1);
+
+        // toggle:check if class exist it will remove and if not means add class
+        h1.classList.toggle("demo");
+        console.log(h1);
+        h1.classList.toggle("test");
+        h1.classList.toggle("tes2");
+        console.log(h1);
+
+        // we can add multiple class at a time:h1.classList.add("red", "big", "bold");
+        // we can remove multiple property:h1.classList.remove("red", "big");
+
+    </script>
+</body>
+</html>

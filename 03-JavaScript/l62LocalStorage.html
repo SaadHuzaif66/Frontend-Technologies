@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+</head>
+<body>
+    <h2>Local Storage</h2>
+    <p>Local storage is a memory in browser where we can store our data permanently</p>
+    <p>Without loal storage memory will be gone after refreshing</p>
+    <p>but wil local storage memory will be permanent even after refreshing</p>
+    <p>local storage will only save strings</p>
+    <ol>
+        <h2>local storage contains 4 methods</h2>
+        <li>setItem</li>
+        <li>getItem</li>
+        <li>removeItem</li>
+        <li>clear</li>
+    </ol>
+
+    <script>
+
+        // setItem
+         localStorage.setItem("username","saad");
+         localStorage.setItem("password","saad@123");
+         localStorage.setItem("email","saadhuzaif@gmail.com")
+
+        //  getItem
+        let username=localStorage.getItem("username");
+        console.log(username)
+        let pass=localStorage.getItem("password");
+        console.log(pass);
+        let email=localStorage.getItem("email");
+        console.log(email);
+
+        // removeItem
+        localStorage.removeItem("email");
+
+        // delete all 
+        // localStorage.clear();
+
+        let obj={
+            name:"Shaik",
+            age:23
+        };
+        // localStorage.setItem("obj",obj);
+        // we cannot store the object in object format so convert it into json from which will be string
+       
+
+        // save object
+        localStorage.setItem("obj",JSON.stringify(obj));
+
+        // to fetch object
+        let details=JSON.parse(localStorage.getItem("obj"));
+        console.log(obj);
+        console.log(details.name);
+        console.log(details.age);
+
+
+
+    </script>
+</body>
+</html>
+data ager ls.sei()
+getiremi

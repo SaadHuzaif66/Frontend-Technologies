@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUNCTIONS</title>
+</head>
+
+<body>
+    <h1>Functions</h1>
+    <p>Function ars set of instruction written to perform some specific task </p>
+    <p>We need to call the function manually </p>
+
+
+    <script>
+        // A simple normal function
+        function greet() {
+            console.log("hello world")
+        }
+
+        greet();
+        // we can call the function n number of times 
+        greet();
+
+
+        // a function with parameter and without return
+        function greeting(name) {
+            console.log("hello" + " " + name)
+        }
+
+        greeting("Saad");
+        greeting("Huzaif");
+
+
+        function add(a, b) {
+            console.log(a + b);
+        }
+        add(10, 20);
+
+
+        // a function with return keyword and parameter
+        function mult(a, b) {
+            return a * b;
+        }
+
+        let prod = mult(10, 2);
+        console.log(prod)
+
+
+        // a function with return but not parameter
+        function mod() {
+            let a = 9, b = 2;
+            return a % b;
+        }
+        let res = mod();
+        console.log(res);
+
+        // default parameter
+
+        function d(a,b=20){
+            console.log(a+b)
+        }
+        d(5);//it take as default value 
+        d(5,10);//it will take as parameter
+        // if a parametr is not provided and vdefault value also not set then it will be undefined 
+
+
+        // lexical scoppping : lexical scoping defines the  accessibility of variable;
+        // a function can access the variable from where it was defined
+        
+        let a=10;
+        function i(){
+            let b=20;
+            function j(){
+                console.log(a+b)
+            }
+            j();
+        }
+        i();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truthy and Falsy Value</title>
+</head>
+
+<body>
+    <h1>Truthy and Falsy values</h1>
+    <p>8 values are falsy in js rest are truthy value</p>
+    <p>Truthy valeu:A value that javascript treats as a true value in boolean context is called truthy value </p>
+    <p>falsy value: A value that js treats as a false value in boolean context</p>
+    <ol>
+        <h2>falsy value</h2>
+        <li>0</li>
+        <li>-0</li>
+        <li>false</li>
+        <li>0n</li>
+        <li>null</li>
+        <li>undefined</li>
+        <li>NaN</li>
+        <li>""</li>
+    </ol>
+
+    <ol>
+        <h2>Truthy values</h2>
+        <li>non zero nummbers</li>
+        <li>non empty string</li>
+        <li>empty array</li>
+        <li>empty object</li>
+        <li>empty function</li>
+    </ol>
+    <script>
+
+
+        let age = 20;
+        if (age) {
+            console.log("allowed");
+        }
+        // here js thing 20 is a truthy value
+
+
+        let a = 0;
+        if (a) {
+            console.log("hello")
+        }
+
+        // here js think it is a falsy value
+
+
+        // falsy value
+        let num = 0;
+        if (num) {
+            console.log("hi")
+        };
+
+        let num1 = -0;
+        if (num1) {
+            console.log("hello")
+        };
+
+        let b = false;
+        if (b) {
+            console.log(b)
+        };
+
+        let c = "";
+        if (c) {
+            console.log("hi")
+        }
+
+
+        if (null) {
+            console.log(d)
+        }
+
+        if (undefined) {
+            console.log("hi")
+        }
+
+        if (NaN) {
+            console.log("hi")
+        }
+
+        //    truthy value;
+        let n1 = 20;
+        if (n1) {
+            console.log("truthy value")
+        }
+        let n2 = "saad";
+        if (n2) {
+            console.log("truthy value")
+        }
+        let arr = [];
+        if (arr) {
+            console.log("truthy value")
+        }
+        let obj = {};
+        if (obj) {
+            console.log("truthy value")
+        }
+        let f = function () { };
+        if (f) {
+            console.log("truthy value")
+        }
+
+        if ("0") {
+            console.log("Yes");
+        }
+
+
+    </script>
+</body>
+
+</html>

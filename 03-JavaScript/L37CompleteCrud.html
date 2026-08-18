@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- complete crud -->
+     <div class="conatiner">
+
+     </div>
+     <script>
+        // create
+         let h1=document.createElement("h1");
+         let h2=document.createElement("h2");
+         let p=document.createElement("p");
+         let p2=document.createElement("p");
+         let container=document.querySelector(".conatiner")
+
+        //  add content
+        h1.textContent="hello wolrd";
+        h2.textContent="Welcome to Dom Operation"
+        p.innerHTML="<b>Lets learns</b>"
+        p2.innerText="<b>Lets hangout</b>"
+        document.body.appendChild(container);
+        container.append(h1,h2,p,p2);
+        
+        // read
+        let head=document.querySelector("h1");
+        console.log(head);
+        let para=document.querySelector("p");
+        console.log(para);
+
+        // update
+        h1.textContent="Hello DOM"
+        p.innerHTML="welcome to js"
+        
+        // delete
+        let del=document.querySelector("p2");
+        container.removeChild(p2);
+        p.remove();
+
+     </script>
+</body>
+</html>

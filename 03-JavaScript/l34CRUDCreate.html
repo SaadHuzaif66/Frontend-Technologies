@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD over html</title>
+</head>
+
+<body>
+    <!-- CRUD Operation -->
+    <div class="container">
+
+    </div>
+    <script>
+        // create operation
+        let container = document.querySelector(".container")
+        let heading = document.createElement("h2");
+
+        // add content
+        heading.textContent = "Learning Dom is fun";
+
+        // append it 
+        // there are two methods to append ie append() and appendChild()
+        // appendchild()will accepts only html elements but append()accepts normal text lets go with appendchild()
+        container.appendChild(heading);
+
+        //    lets create another div and use append()
+        let c2 = document.createElement("div");
+        let para = document.createElement("p");
+
+        // add content
+        para.textContent = "para created inside div using dom"
+
+        // append note first append div inside the body
+        document.body.appendChild(c2);
+        // now append para inside the container
+        c2.append(para, "hello guys welcome to Dom");
+
+        // prepend():it is a add at the first
+        let a=document.createElement("a");
+        a.textContent="click me";
+        document.body.prepend(a);
+        a.setAttribute("href","https:www.google.com");
+        console.log(a);
+
+
+    </script>
+</body>
+
+</html>

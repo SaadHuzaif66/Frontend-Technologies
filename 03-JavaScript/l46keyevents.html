@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Events</title>
+</head>
+
+<body>
+    <h2>Key Events</h2>
+    <input type="text" id="inp">
+    <script>
+        // keyevents
+        // keydown
+        // keyup
+        // keupres
+
+        // key down
+        let inp = document.querySelector("#inp");
+        inp.addEventListener("keydown", () => {
+            console.log("key down");
+        })
+
+        // key up
+        inp.addEventListener("keyup", () => {
+            console.log("key up");
+        });
+
+        // key press
+        inp.addEventListener("keypress", () => {
+            console.log("key press");
+        });
+
+        inp.addEventListener("keydown", (e) => {
+            console.log(e.key);//represent whatever i press
+        });
+    </script>
+</body>
+
+</html>

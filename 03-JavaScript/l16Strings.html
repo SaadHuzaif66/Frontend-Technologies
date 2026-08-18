@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String</title>
+</head>
+
+<body>
+    <h1>Strings</h1>
+    <p>Strings are the sequence of character or collecton of character</p>
+
+    <h2>String Methods</h2>
+    <ol>
+        <li>length</li>
+        <li>index[]</li>
+        <li>chartAt()</li>
+        <li>at()</li>
+        <li>toString</li>
+        <li>indexOf</li>
+        <li>lastIndexOf</li>
+        <li>fromCharCode</li>
+
+
+    </ol>
+    <p>String interpolation:It is the process of embedding the variables or solving an expression inside a string using backticks </p>
+
+    <script>
+
+        // defining a string
+        let name = "Huzaif"
+        console.log(name);
+
+        // String Interpolation
+
+        let ename="saad";
+        let salary=3000;
+        console.log(`your name is ${ename} and salary is ${salary}`);
+
+
+        // String Metod
+        console.log(name.length);
+
+        // index
+        console.log(name[0]);
+        console.log(name[1]);
+        console.log(name[2]);
+        console.log(name[3]);
+        console.log(name[4]);
+        console.log(name[5]);
+        console.log(name[-1]);//undefined bcoz negativ index not supported
+
+        // chartAt()
+        console.log(name.charAt(0));
+        console.log(name.charAt(1));
+
+        // at():negative index supported
+        console.log(name.at(0));
+        console.log(name.at(1));
+        console.log(name.at(-1));
+        console.log(name.at(-2));
+
+         // tosString convert from number to string
+        let n=10;
+        let s=n.toString();
+        console.log(s)
+        console.log(typeof(s));
+
+
+        // indexof
+        let namee="saad huzaif";
+        console.log(namee.indexOf('a'))
+        console.log(namee.lastIndexOf('a'))
+       
+        // charCodeAt():return the acsii value of the character
+        let prog="java";
+        console.log(prog.charCodeAt("1"))
+
+        // fromCharCode 
+        // convert number to ascii value
+        // let num=97;
+        // let r=num.fromCharCode('67')
+        // console.log(r)
+       
+
+
+        
+    </script>
+</body>
+
+</html>
+<!-- | Method          | Memory Trick    |
+| --------------- | --------------- |
+| `length`        | 📏 Ruler        |
+| `charAt()`      | 🎯 Target       |
+| `at()`          | 🚪 Address      |
+| `toUpperCase()` | ⬆️ Lift         |
+| `toLowerCase()` | ⬇️ Basement     |
+| `trim()`        | ✂️ Barber       |
+| `trimStart()`   | ✂️ Left Barber  |
+| `trimEnd()`     | ✂️ Right Barber |
+| `slice()`       | 🍕 Pizza Cutter |
+| `substring()`   | ✂️ Safe Cutter  |
+| `replace()`     | 🔄 Exchange One |
+| `replaceAll()`  | 🌍 Exchange All |
+| `includes()`    | 🕵 Detective    |
+| `startsWith()`  | 🚪 Front Door   |
+| `endsWith()`    | 🏁 Finish Line  |
+| `split()`       | ✂️ Scissors     |
+| `concat()`      | 🤝 Handshake    |
+| `repeat()`      | 🔁 Xerox        |
+| `padStart()`    | 🛡 Left Shield  |
+| `padEnd()`      | 🛡 Right Shield | -->

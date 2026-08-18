@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+
+<body>
+    <h1>Arrays</h1>
+    <p>Arrays are the homogenous or heterogenous collection of data items.
+        index starts with 0
+        it stores the data in a contigeous memory allocation
+    </p>
+    <h1>Arrays methods</h1>
+    <ol>
+        <li>lenght</li>
+        <li>index</li>
+        <li>update</li>
+        <li>last element</li>
+    </ol>
+    <script>
+        // array using new keyword
+        let array=new Array(10,20,30);
+        console.log(array);
+        // delete arry
+        delete array[0];
+        console.log(array)
+        // for of loop
+        for(let i of array){
+            console.log(i)
+        }
+
+        // for in loop
+        for(let i in array){
+            console.log(i)
+        }
+
+
+        // homogenouse array
+        let arr = [1, 2, 3, 4];
+        // all element acess
+        console.log(arr);
+        // individual acess
+        console.log(arr[0]);
+        console.log(arr[1]);
+        // total length of array
+        console.log(arr.length);
+        console.log(arr[2]);
+        // updating an array
+        arr[3] = 50;
+        console.log(arr);
+        // finding the last element
+        console.log(arr[arr.length-1]);
+
+
+        // heterogenous array
+        let hetro=["saad",45,false,7829966847];
+        console.log(hetro);
+        console.log(hetro[hetro.length-1]);//last element
+        console.log(hetro[hetro.length-2]);//second last element
+        console.log(hetro[0]);
+        hetro[2]=true;//updation
+        console.log(hetro);
+        console.log(hetro.length);
+        hetro[4]="Bangalore";
+        console.log(hetro);
+
+        hetro[7]="raichur";
+        console.log(hetro)
+        console.log(hetro.length)
+
+
+         </script>
+</body>
+
+</html>

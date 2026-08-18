@@ -1,0 +1,66 @@
+<!-- | Declaration          | Memory Phase                 |
+| -------------------- | ---------------------------- |
+| `var a`              | `undefined`                  |
+| `let a`              | Uninitialized                |
+| `const a`            | Uninitialized                |
+| Function Declaration | Entire Function              |
+| Function Expression  | `undefined` (if using `var`) |
+| Arrow Function       | TDZ (if using `let`/`const`) | -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+
+<body>
+    <h2>Hosisting</h2>
+    <p>Hosisting is the process in which declaration part move top of their respective scope b4 code execution</p>
+    <p>Hositibg is possible with var,let and const but with let and const they will be in temporary dead zone</p>
+    <p>var value undefined and let and const will be temprory dead zone</p>
+
+    <script>
+        // var hoisting
+        console.log(a);//undefined bcoz of hosting
+        var a = 20;
+        console.log(a);//20
+
+        // let 
+        // console.log(b);//ref error bocoz of temprory dead zone
+        let b = 40;
+        console.log(b);
+
+        //const
+        // console.log(c);//ref error 
+        const c = 100;
+        console.log(c);
+
+        // normal function is supported hositing but not the function expression and arrow function
+
+        greet();//run bcoz of function hositing
+        function greet() {
+            console.log("Hello world")
+        }
+
+
+        // hosisting with function expression 
+        // fe();//ref error
+        let fe = function () {
+            console.log("function expression");
+        }
+        //    fe();//psooible
+
+
+        // arrow function
+        arr();//ref error
+        let arr = (() => {
+            console.log("Arraow function")
+        })
+
+    </script>
+</body>
+
+</html>

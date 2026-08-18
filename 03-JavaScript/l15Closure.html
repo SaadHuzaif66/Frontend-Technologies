@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closure</title>
+</head>
+<body>
+    <h2>Closure</h2>
+    <p>A closure is a function that remembers and acess the variables from its outer function even after the outer function has finished executing </p>
+
+    <script>
+          function outer(){
+            let name="saad";
+
+            return function inner(){
+                console.log(name);
+            };
+          }
+          let inner=outer();
+          inner();
+    </script>
+</body>
+</html>

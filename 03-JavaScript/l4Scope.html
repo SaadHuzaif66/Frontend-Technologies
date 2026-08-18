@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globe scope</title>
+</head>
+
+<body>
+    <h1>block scope varibale</h1>
+    <p>let is a block scope varibale it means it can accesible within the block</p>
+
+    <script>
+
+        // 1)block scope
+        // let
+        if (true) {
+            let x = 100;
+            console.log(x);
+            // inside the block
+        }
+        // outside the block referenceerror  
+        // console.log(x);
+
+
+        // const
+        if (true) {
+            const pi = 3.142;
+            console.log(pi);
+        }
+        // console.log(pi); //reff error
+
+        
+        // var it is global scope and function scope can be accesible outside the block
+        if (true) {
+            var name = "Saad";
+            console.log(name);
+        }
+        console.log(name);
+
+
+        // mix example
+        {
+            var x = "huzaif";
+            let y = "abhi";
+            const z = "tanveer"
+
+        };
+        console.log(x)
+        // console.log(y)
+        // console.log(z)
+
+
+        // 2)function scope
+        function fun(){
+            let i=1;
+            var j=2;
+            const k=3;
+            console.log(i)
+            console.log(j)
+            console.log(k)
+
+
+        }
+        fun();
+        // cannot be access from outside
+        // console.log(i);
+        // console.log(j);
+        // console.log(k);
+    </script>
+</body>
+
+</html>

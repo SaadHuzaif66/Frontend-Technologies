@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Event</title>
+</head>
+
+<body style="height:2500px; width: 20000px;">
+    <h1>hello world</h1>
+    <script>
+        window.addEventListener("load", () => {
+            console.log("Website loaded")
+        });
+
+        window.addEventListener("resize", function () {
+
+            console.log(window.innerWidth);
+
+        });
+
+        window.addEventListener("online",()=>{
+            console.log("Internet Connected");
+        })
+
+        window.addEventListener("offline",()=>{
+            console.log("internet disconnected")
+        })
+
+        window.addEventListener("scroll",()=>{
+            console.log(window.scrollX)
+            console.log(window.scrollY)
+        })
+
+    </script>
+
+</body>
+
+</html>

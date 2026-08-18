@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // An exapmle of promises with setTimeInterval
+        let myPromise = new Promise((resolve, reject) => {
+            let mallOpen = false;
+            if (mallOpen) {
+                resolve("you can doing Shopping")
+            } else {
+                reject("Sorry mall is closed,You cannot do shopping")
+            }
+        }).then((data) => {
+            console.log(data)
+
+        }).catch((error) => {
+            console.log(error)
+        }).finally(() => {
+            console.log("Shopping process completed");
+        })
+
+
+        // login credentials
+        let myLogin = new Promise((resolve, reject) => {
+            let credentials = true;
+
+            setTimeout(() => {
+                if (credentials) {
+                    resolve("Welcome to home Page")
+                } else {
+                    reject("your credentials are incorrect")
+                }
+            }, 2000);
+
+        }).then((data) => {
+            console.log(data)
+        }).catch((err) => {
+            console.log(err)
+        }).finally(() => {
+            console.log("if your credentials are correct you can login else not")
+        })
+
+        // promise using chaining
+        let calcu=new Promise((resolve,reject)=>{
+            resolve(10);
+        }).then((add)=>{
+            console.log(add)
+            return add+2;
+        }).then((sub)=>{
+            console.log(sub)
+            return sub-2;
+        }).then((mul)=>{
+            console.log(mul);
+            return mul*2
+        }).then((div)=>{
+           console.log(div);
+           return div/2;
+        }).then((finalresult)=>{
+            console.log(finalresult);
+        })
+    </script>
+</body>
+
+</html>

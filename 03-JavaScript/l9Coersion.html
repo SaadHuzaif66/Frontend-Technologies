@@ -1,0 +1,104 @@
+<!-- | Operator | JavaScript Kya Karta Hai?            |
+| -------- | ------------------------------------ |
+| `+`      | String mile to concatenate karta hai |
+| `-`      | Number me convert karta hai          |
+| `*`      | Number me convert karta hai          |
+| `/`      | Number me convert karta hai          |
+| `%`      | Number me convert karta hai          |
+ -->
+
+ <!-- explicit conversion
+  | Convert To | Method              |
+| ---------- | ------------------- |
+| Number     | `Number(value)`     |
+| Integer    | `parseInt(value)`   |
+| Decimal    | `parseFloat(value)` |
+| String     | `String(value)`     |
+| Boolean    | `Boolean(value)`    |
+ -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Coersion</h1>
+    <p>It is the process of automatic conversion of one datype to another</p>
+    <script>
+
+        console.log("5" + 5);
+        console.log(typeof ("5" + 5));
+        //    in the above exapmle number 5 has converted to string 5
+        console.log("5" - 3);
+        console.log(typeof ("5" - 3));
+        // in the above example string has converted to number 
+
+        console.log("10" + 2 + 5);//o:1025
+        console.log(typeof ("10" + 2 + 5));
+
+        console.log("5" * 2)
+        console.log("10" / 2)
+        console.log("9" % 2)
+        console.log(true + 1);
+        console.log(false + 5);
+        console.log(null + 5);
+        console.log(undefined + 5);
+
+        // explicit conversion:In these we convert one data type to another
+
+        let a = "100";
+        console.log(a)
+        console.log(typeof (a));
+        // let do conversion explicitly
+        // 1)1st way
+        let b = Number(a);
+        console.log(b);
+        console.log(typeof (b));
+
+        //number to string 
+        let c = 20;
+        let str = String(c);
+        console.log(str)
+        console.log(typeof (str));
+
+        // 2nd way
+
+        // string to int
+        let num = "50";
+        let num2 = parseInt(num);
+        console.log(num2)
+        console.log(typeof (num2));
+
+        // float to int
+        let num3 = 10.55;
+        let num4 = parseInt(num3);
+        console.log(typeof (num4));
+
+        // number to string
+        let num5 = 10;
+        let s = String(num5);
+        console.log(s);
+        console.log(typeof (s));
+
+        // boolean to string
+        let a1 = true;
+        console.log(String(a1));
+
+        // string to boolean
+        Boolean("Hello")
+
+
+        // isNan():check whether it is not a number or not
+        // return true or false value
+        console.log(isNaN("hello"))
+        console.log(isNaN(20))
+            
+
+    </script>
+</body>
+
+</html>

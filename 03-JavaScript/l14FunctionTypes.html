@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Function Types</h1>
+    <ol>
+        <li>Named Function</li>
+        <li>Anonymous Function</li>
+        <li>Function Expression</li>
+        <li>Firtst class function</li>
+        <li>immediately invoked function expression </li>
+        <li>Arrow function</li>
+        <li>Higher Order Function</li>
+        <li>call back function</li>
+        <li>Nested fuction</li>
+    </ol>
+
+    <script>
+        // 1)named function:a function with an identifier
+        function greet() {
+            console.log("I am Named functions")
+        }
+        greet();
+
+
+        // 2)Anonymous function:A fuction without an identifier means without the name
+        // The function need to store inside a varible as value for calling
+
+        let Ano = function () {
+            console.log("I am anonymous function I dont have any name ");
+        }
+        Ano();
+
+
+        // 3)function Expression:
+        // An expression of function storing inside a variable as a value
+
+        let fe = function () {
+            console.log("I am Expression function I dont have any name so I need a varible to store store my whole function expression")
+        }
+        fe();
+
+
+        // 4)first class function
+        // a function which is treated as a value and stored inisde the varible
+
+        let fc = function () {
+            console.log("I am First class function stored inside a variable")
+        }
+        fc();
+
+
+        // 5)Immdiately Invoked Function Expression
+        // a function which is immediately executes after creation
+        // It will prevent the override problems
+        // syntax: (function(){})();
+        // IVFE is executed only once
+
+        (function () {
+            console.log("I am IVFE function")
+        })();
+
+
+        // second function will override the first one so overcome this we use IVFE
+
+        (function disp() {
+            console.log("display 1")
+        })();
+
+
+        function disp() {
+            console.log("I am display 2")
+        }
+        disp();
+
+
+        // 6)Arrow Function:It is a shorter way to write the function expression
+        // syntax:()=>{};
+
+        let af = () => {
+            console.log("Hello I am arrow function")
+        };
+        af();
+        // arrow function with parameter
+        let af1 = (name) => {
+            console.log("hello" + " " + name)
+        }
+        af1("saad");
+        // arrow function with return
+        let ar3 = () => {
+            let a = 20, b = 30;
+            return a + b;
+        }
+        let res = ar3();
+        console.log(res);
+
+        // arrow function with return and parameter
+        let ar4 = (a, b) => {
+            return a * b;
+        }
+        let res1 = ar4(10, 2);
+        console.log(res1);
+
+
+        // shorter arrow function
+        let add = (a, b) => a + b;
+        console.log(add(10, 20));
+
+        // Higher Order Function
+        // A function which return another function
+        // A function which accepts another function as an argument is called as HOF or
+
+
+        // a function return another function
+        // let ho = function () {
+        //     return function grt() {
+        //         console.log("Hello saad");
+
+        //     }
+
+        // }
+
+        // let rslt = ho();
+        // // now call this
+        // rslt();       
+
+        // a function return another function
+        function f1() {
+            return function f2() {
+                console.log("Returned Function")
+            }
+        };
+        let f = f1();
+        f();
+
+
+        // a function as an argument
+
+        function greet() {
+            console.log("Hello Duniya main hu higher order function")
+        };
+
+
+        function higherOrder(fun) {
+            fun();
+
+        }
+        higherOrder(greet);
+
+
+        //   nested function:a function inside another function
+
+        function outer() {
+            console.log("Outside function")
+            function inner() {
+
+                console.log("hello I am function inside another function")
+            };
+            inner();
+
+        };
+        outer();
+
+        let a = 20, b = 30;
+        function calc() {
+            function add() {
+                console.log(a + b)
+            }
+            add();
+        };
+
+        calc();
+
+        // Call back function
+        // a function which is passed as an argument to another function is called  call backed function
+
+        function apple() {
+            console.log("🍎 Apple");
+        }
+
+        function banana() {
+            console.log("🍌 Banana");
+        }
+
+        function fruits(fun) {
+            fun();
+        }
+
+        fruits(apple);
+        fruits(banana);
+
+       console.log("function practice")
+    //    named function
+        function funs(){
+            console.log("name function")
+        }
+        funs();
+
+        // anonymous function
+        let ano=function(){
+            console.log("anonymous function")
+
+        };
+        ano();
+
+
+        // function expression
+        let FE =function(){
+            console.log("fuction expression")
+        };
+        FE();
+
+        // first class function
+        let FCF=function(){
+            console.log("first class function")
+        };
+        FCF();
+
+        // IIFE
+        (function(){
+            console.log("IIFE function");
+        }());
+
+        // arrow function
+        let ar=()=>{
+            console.log("Arrow function")
+        }
+        ar();
+         
+        // higher order function:return another function
+        let hof=function(){
+            return function f(){
+                console.log("Higher order function returned function")
+            }
+        }
+    
+        let hoff=hof(); //outer function call 
+        hoff();//inner function call
+        
+        // accept another function as an rguement
+        function x(){
+           console.log("function accepts another function as an argument")
+        }
+        function hf(x){
+            x();
+        
+        }
+        hf(x);
+
+        // nested function
+        function o(){
+            console.log("outer function");
+            function i(){
+                console.log("inner function")
+            };
+            i(); 
+        };
+        o();
+
+        // call back function
+
+        function tomato(){
+            console.log("tomato")
+        };
+        function onion(){
+            console.log("onion")
+        }
+        function vegetables(z){
+            z()
+        };
+
+        vegetables(tomato);
+        vegetables(onion);
+        
+    </script>
+</body>
+
+</html>

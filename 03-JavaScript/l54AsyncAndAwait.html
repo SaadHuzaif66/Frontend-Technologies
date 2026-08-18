@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async and Await</title>
+</head>
+
+<body>
+    <h2>Async and Await</h2>
+    <p>Async and Await and are two keyords in js which is used to execute the asynchronous code in more readable format.
+    </p>
+    <p>instead of chaining with .then and catch we can use await inside the asyn function to pause a execution until
+        promise is resolved or rejected</p>
+
+    <script>
+
+        // function login() {
+        //     return new Promise((resolve) => {
+        //         setTimeout(() => {
+        //             resolve("Login Successful");
+        //         }, 2000);
+        //     });
+        // }
+
+        // async function homePage() {
+        //     let message = await login();
+        //     console.log(message);
+        //     console.log("Welcome Home");
+        // }
+
+        // homePage();
+
+
+        let promise = new Promise((resolve) => {
+            setTimeout(() => {
+                resolve("data fetched")
+            }, 2000)
+        });
+
+        async function getData() {
+            try {
+                let data = await promise;
+                console.log(data)
+            } catch (error) {
+                console.log(error)
+            }
+        }
+        getData();
+
+
+        
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Over CSS</title>
+</head>
+
+<body>
+    <h1 class="h1">CRUD Over CSS</h1>
+    <p class="p">This is the program where we are using CRUD properties on styles</p>
+
+    <img class="img">
+    <script>
+
+        //  ways to add css
+        // 1)propertyName:allows adding one property at a time
+        // 2)setProperty:allows adding one property at a time
+        // 3)cssText:allows adding multiple properties at a time
+        
+        // using Property Name:lower camel case
+        let h1 = document.querySelector(".h1");
+        h1.style.color = "white";
+        h1.style.backgroundColor = "black";
+        h1.style.textAlign = "center";
+        h1.style.border = "2px solid pink";
+        h1.style.borderRadius = "10px";
+
+        // using setproperty
+        h1.style.setProperty("height","50px")
+        h1.style.setProperty("padding","50px");
+        h1.style.setProperty("box-shadow","15px 15px 5px 4px goldenrod");
+
+
+        // using CSSText:I can add multiple property at a time
+        let p=document.querySelector(".p");
+        p.style.cssText="border:2px solid black; margin-top:50px; background-color:purple;color:white;font-size:25px;padding:20px;border-radius:20px;text-align:center;box-shadow:15px 15px 5px 4px goldenrod";
+
+        // read
+        //getPropertyValue
+        console.log(h1.style.getPropertyValue('background-color'));
+        console.log(h1.style.getPropertyValue("color"));
+        console.log(h1.style.getPropertyValue("border"));
+        console.log(h1.style.getPropertyValue("box shadow"));
+
+        // update is same as setproperty
+        // it will overide the existing property
+        p.style.setProperty('border-radius',"100px")
+
+
+        //removeProperty
+        p.style.removeProperty('border');
+        p.style.removeProperty('box-shadow');
+
+
+        // for create or add
+        // propertyName,setProperty,csstext
+        // for update:setProperty
+        // for fetch:getPropertyValue
+        // for remove:removeProperty
+        
+
+    </script>
+</body>
+
+</html>

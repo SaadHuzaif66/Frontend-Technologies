@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Varibales</h1>
+    <p>varibles are the container for storing the values</p>
+    <p>In javascript there are 3 ways to declare a varibale</p>
+    <ol>
+        <li>var:it is a global and function scope</li>
+        <li>let:it is a blocked scope</li>
+        <li>const:it is a blocked scope</li>
+    </ol>
+    <script>
+
+        // var is a global and function scoped 
+        // with var declaration,decl+ini,re-decl,re-ini is possible
+        var a;//decl
+        a=20;//init
+        console.log(a)
+        var a1=30;//decl+ini
+        console.log(a1)
+        var a;//re-decl
+        a=50;//re-ini
+        console.log(a)
+
+        
+
+        // let is a blocked scoped variable 
+        // with let  decl+ini+re-ini is possible re decl is not possible 
+
+        let b;//decl
+        b=100;//init
+        console.log(b);
+        let b1=500;//decl+ini
+        // let b;   //rec-decl not possible
+         b=1000;//re-ini
+         console.log(b);
+        
+
+        //const 
+        // with const nothing is posiible no decl+redec+reini+ini
+        // only decl+ini is possible
+        const pi=3.14
+        console.log(pi)
+        
+    </script>
+</body>
+</html>

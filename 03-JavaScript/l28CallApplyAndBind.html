@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <h2>Call</h2>
+    <p>call() is a method in JavaScript that invokes (calls) a function immediately with a specified this value and accepts arguments separately (comma-separated).</p>
+    <h2>apply</h2>
+    <p>apply() is a method in JavaScript that invokes (calls) a function immediately with a specified this value and accepts arguments as an array.</p>
+    <h2>bind</h2>
+    <p>Returns a new function with the this value permanently bound, without executing it immediately.</p>
+    <script>
+
+        // call()
+        let obj1 = {
+            name: "saad"
+        };
+
+        let obj2 = {
+            name: "huzaif"
+        }
+        let obj3 = {
+            name: "mohammed"
+        }
+        // create a function 
+        function greet() {
+            console.log("hello " + this.name)
+        };
+
+        greet();//ref window
+        greet.call(obj1);//change window ref to object ref
+        greet.call(obj2);
+        greet.call(obj3);
+
+        // call with argument
+        function intro(city, age) {
+            console.log(this.name+" "+ city+" "+ age);
+        }
+
+        let person = {
+            name: "Saad"
+        };
+
+        intro.call(person, "Hyderabad", 21);
+
+
+
+        // apply()
+        // it will take two argument one is object and second is parameter
+        // apply is same as call but it arguments
+        let obj4 = {
+            name: "Aftab"
+        }
+
+        let obj5 = {
+            name: "shaik"
+        }
+
+        function display(city,age) {
+            console.log(this.name+" "+city+" "+age)
+
+        }
+
+        display.apply(obj4, [24, "Mumbai"])
+        display.apply(obj5, [25, "bangalore"])
+
+        // bind()
+        // it will not execute the function immediately 
+        // it will return a new function we need to store that and call
+
+        let obj6={
+            name:"abhi"
+        }
+        let obj7={
+            name:"tanveer"
+        }
+
+        function fetch(){
+            console.log(this.name)
+        }
+        let res=fetch.bind(obj6)
+        let res2=fetch.bind(obj7)
+        res();
+        res2();
+    </script>
+</body>
+
+</html>

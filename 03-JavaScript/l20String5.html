@@ -1,0 +1,82 @@
+<!-- | Method       | Shortcut        | Work           |
+| ------------ | --------------- | -------------- |
+| `split()`    | ✂️ Scissors     | String ➜ Array |
+| `concat()`   | 🤝 Handshake    | Join Strings   |
+| `repeat()`   | 🔁 Xerox        | Repeat String  |
+| `padStart()` | 🛡 Left Shield  | Fill Left      |
+| `padEnd()`   | 🛡 Right Shield | Fill Right     | -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>String methods</h1>
+    <ol>
+        <li>split</li>
+        <li>concat</li>
+        <li>repeat</li>
+        <li>padstart</li>
+        <li>padend</li>
+    </ol>
+    <script>
+
+        // split():it is used to split in the form of array
+        let str1 = "saad huzaif"
+        console.log(str1.split(""));//zero space single charcter array
+        console.log(str1.split(" "));//one space two letter array
+
+        let str2="javascript";
+        console.log(str2.split(""));
+
+        let str3="20+30";
+        console.log(str3.split("+"));//from string to number use + operator
+
+
+        let str4="A-B-c";
+        console.log(str4.split("-"));//use -pen to make seperate string
+
+
+
+        // concat:it is used to combine the charcter or words
+        // joinning two string into one
+        let name1="saad";
+        let name2="huzaif";
+        console.log(name1.concat(name2));
+        console.log(name1.concat(" ",name2)); //for space between the name 
+
+
+        // repeat: it is used to repeat the string no of times
+        let str5="huzaif";
+        console.log(str5.repeat(5));
+        let num="45";
+        console.log(num.repeat(4));
+
+
+        // padstart();it will fill the remaining length
+        // it will take one argument
+
+        let str6="h";
+        console.log(str6.padStart(4,"0"));
+        console.log(str6.padStart(4,"*"));
+
+
+        // padEnd:it will fill the remaining length on the right side
+        // it will take two argument one is lenght and another is value
+
+        let str7="saad";
+        console.log(str7.padEnd(10,"huzaif"));
+
+        let str8="1234";
+        console.log(str8.padEnd(10,"567890"))
+
+
+         </script>
+</body>
+
+</html>

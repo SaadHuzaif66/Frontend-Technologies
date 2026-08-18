@@ -1,0 +1,83 @@
+<!-- | Method         | Shortcut        | Returns          |
+| -------------- | --------------- | ---------------- |
+| `replace()`    | 🔄 Exchange One | New String       |
+| `replaceAll()` | 🌍 Exchange All | New String       |
+| `includes()`   | 🕵 Detective    | `true` / `false` |
+| `startsWith()` | 🚪 Front Door   | `true` / `false` |
+| `endsWith()`   | 🏁 Finish Line  | `true` / `false` | -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h3>String Methods</h3>
+    <ol>
+        <li>replace</li>
+        <li>replaceAll</li>
+        <li>includes</li>
+        <li>startwith</li>
+        <li>endwith</li>
+    </ol>
+
+    <script>
+
+        // replace: it will replace the first match argument
+        // it will take two parameter
+        let str = 'java'
+        console.log(str.replace('j', 'b'));
+
+        let str2="learning java"
+        console.log(str2.replace('java','javascript'));
+
+        // it will replace the first match argument 
+        let str3='cat cat cat'
+        console.log(str3.replace('cat','tiger'));
+
+
+        // replaceAll :will replace all the macth argument
+        // it will also take the two argument
+        let str4='cat cat cat'
+        console.log(str4.replaceAll('cat','lion'))
+
+        let str5='saad';
+        console.log(str5.replace('a','e'))
+        console.log(str5.replaceAll('a','e'))
+
+
+        // include:return true or false 
+        // check whether the character is present or not
+
+        let name="saad huzaif"
+        console.log(name.includes('huzaif'));//included
+        console.log(name.includes('saas')); //not included
+
+        let email="saad@123gamil.com"
+        console.log(email.includes('@'));
+
+        let number="12345677";
+        console.log(number.includes('7'));
+        console.log(number.includes('0'));
+
+
+        // startsWith and endsWith
+        // check whether the given charcter is starting with or not
+        // return true or false
+
+        let char='hello world'
+        console.log(char.startsWith('hello'))
+        console.log(char.endsWith('world'))
+        console.log(char.startsWith('sello'))
+        console.log(char.endsWith('hello'))
+
+        
+    </script>
+</body>
+
+</html>
