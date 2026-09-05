@@ -1,0 +1,28 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#head{
+    font-weight: 900;
+
+}
+#btn{
+    padding: 10px 60px;
+    border-radius: 30px;
+    border: none;
+    background-color: orange;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+#btn:hover{
+    box-shadow: 0px 0px 10px 1px yellow;
+
+}
+
+p{
+    font-size: 20px;
+    
+}
